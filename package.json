@@ -1,0 +1,21 @@
+{
+  "name": "ace-streaming-recommender",
+  "version": "0.1.0",
+  "description": "Streaming de filmes com recomendações por deep learning (TensorFlow.js no navegador)",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "browser-sync start --server --files 'index.html,style.css,src/**/*.js,data/*.json' --port 3100 --listen localhost --no-notify --no-ui",
+    "api": "node --env-file=.env --watch server/index.js",
+    "db:up": "docker compose up -d --wait",
+    "db:down": "docker compose down",
+    "db:psql": "docker compose exec db psql -U ace"
+  },
+  "devDependencies": {
+    "browser-sync": "^3.0.4"
+  },
+  "dependencies": {
+    "fastify": "^5.12.8",
+    "pg": "^8.23.1"
+  }
+}

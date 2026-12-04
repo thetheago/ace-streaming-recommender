@@ -1,0 +1,294 @@
+[
+  {
+    "id": 1,
+    "name": "Ana",
+    "age": 29,
+    "history": [
+      {
+        "movieId": 1,
+        "rating": 5
+      },
+      {
+        "movieId": 2,
+        "rating": 5
+      },
+      {
+        "movieId": 4,
+        "rating": 4
+      },
+      {
+        "movieId": 5,
+        "rating": 5
+      },
+      {
+        "movieId": 6,
+        "rating": 4
+      },
+      {
+        "movieId": 31,
+        "rating": 2
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Bruno",
+    "age": 34,
+    "history": [
+      {
+        "movieId": 25,
+        "rating": 5
+      },
+      {
+        "movieId": 26,
+        "rating": 5
+      },
+      {
+        "movieId": 27,
+        "rating": 4
+      },
+      {
+        "movieId": 28,
+        "rating": 5
+      },
+      {
+        "movieId": 29,
+        "rating": 4
+      },
+      {
+        "movieId": 3,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Lucas (Kids)",
+    "age": 8,
+    "history": [
+      {
+        "movieId": 8,
+        "rating": 5
+      },
+      {
+        "movieId": 9,
+        "rating": 4
+      },
+      {
+        "movieId": 10,
+        "rating": 5
+      },
+      {
+        "movieId": 11,
+        "rating": 5
+      },
+      {
+        "movieId": 13,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Diego",
+    "age": 24,
+    "history": [
+      {
+        "movieId": 14,
+        "rating": 5
+      },
+      {
+        "movieId": 15,
+        "rating": 4
+      },
+      {
+        "movieId": 16,
+        "rating": 5
+      },
+      {
+        "movieId": 17,
+        "rating": 4
+      },
+      {
+        "movieId": 19,
+        "rating": 3
+      },
+      {
+        "movieId": 36,
+        "rating": 3
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Elisa",
+    "age": 31,
+    "history": [
+      {
+        "movieId": 30,
+        "rating": 5
+      },
+      {
+        "movieId": 31,
+        "rating": 5
+      },
+      {
+        "movieId": 32,
+        "rating": 5
+      },
+      {
+        "movieId": 33,
+        "rating": 4
+      },
+      {
+        "movieId": 34,
+        "rating": 3
+      },
+      {
+        "movieId": 41,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Fernando",
+    "age": 45,
+    "history": [
+      {
+        "movieId": 20,
+        "rating": 5
+      },
+      {
+        "movieId": 21,
+        "rating": 4
+      },
+      {
+        "movieId": 22,
+        "rating": 5
+      },
+      {
+        "movieId": 23,
+        "rating": 5
+      },
+      {
+        "movieId": 24,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Gabi",
+    "age": 17,
+    "history": [
+      {
+        "movieId": 37,
+        "rating": 5
+      },
+      {
+        "movieId": 38,
+        "rating": 5
+      },
+      {
+        "movieId": 39,
+        "rating": 4
+      },
+      {
+        "movieId": 10,
+        "rating": 3
+      },
+      {
+        "movieId": 40,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Helena",
+    "age": 52,
+    "history": [
+      {
+        "movieId": 20,
+        "rating": 4
+      },
+      {
+        "movieId": 30,
+        "rating": 5
+      },
+      {
+        "movieId": 41,
+        "rating": 5
+      },
+      {
+        "movieId": 42,
+        "rating": 4
+      },
+      {
+        "movieId": 1,
+        "rating": 3
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Igor",
+    "age": 22,
+    "history": [
+      {
+        "movieId": 35,
+        "rating": 5
+      },
+      {
+        "movieId": 36,
+        "rating": 5
+      },
+      {
+        "movieId": 34,
+        "rating": 3
+      },
+      {
+        "movieId": 10,
+        "rating": 4
+      },
+      {
+        "movieId": 24,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Júlia",
+    "age": 38,
+    "history": [
+      {
+        "movieId": 15,
+        "rating": 5
+      },
+      {
+        "movieId": 4,
+        "rating": 5
+      },
+      {
+        "movieId": 2,
+        "rating": 4
+      },
+      {
+        "movieId": 16,
+        "rating": 4
+      },
+      {
+        "movieId": 1,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Perfil Novo",
+    "age": 30,
+    "history": []
+  }
+]

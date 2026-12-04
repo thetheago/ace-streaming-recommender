@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ace+ — Streaming com Deep Learning</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Tela: Quem está assistindo? -->
+    <section id="profiles" class="profiles-screen" hidden>
+      <div class="brand brand--big">ace<span>+</span></div>
+      <h1>Quem está assistindo?</h1>
+      <div id="profileList" class="profile-list"></div>
+      <p class="profiles-screen__hint">Cada perfil tem um histórico diferente — é isso que a rede neural aprende.</p>
+    </section>
+
+    <!-- App principal -->
+    <div id="app" hidden>
+      <header class="topbar">
+        <div class="brand">ace<span>+</span></div>
+        <nav class="topbar__nav">
+          <a href="#" class="is-active">Início</a>
+          <a href="#rows">Filmes</a>
+        </nav>
+        <div class="topbar__right">
+          <button id="labToggle" class="btn btn--lab" aria-expanded="false" aria-controls="lab">🧠 Laboratório</button>
+          <button id="currentProfile" class="profile-chip" title="Trocar perfil"></button>
+        </div>
+      </header>
+
+      <section id="hero" class="hero"></section>
+      <main id="rows" class="rows"></main>
+
+      <footer class="footer">
+        Projeto de estudo · Pós em Engenharia de Software com IA Aplicada · TensorFlow.js no navegador
+      </footer>
+    </div>
+
+    <!-- Laboratório de Deep Learning -->
+    <aside id="lab" class="lab" aria-hidden="true" aria-label="Laboratório de Deep Learning">
+      <header class="lab__head">
+        <div>
+          <h2>Laboratório</h2>
+          <p id="labEnv" class="lab__env">carregando TensorFlow.js…</p>
+          <p id="labMemory" class="lab__env"></p>
+        </div>
+        <button id="labClose" class="modal__close" aria-label="Fechar laboratório">✕</button>
+      </header>
+
+      <div class="lab__scroll">
+        <p id="labFatal" class="lab__fatal" hidden></p>
+
+        <section class="lab__section">
+          <div class="lab__section-head">
+            <h3>Etapas do ROTEIRO</h3>
+            <button id="recheckBtn" class="btn btn--ghost btn--sm">Verificar</button>
+          </div>
+          <p class="lab__hint">Validado automaticamente. Salvou o código? A página recarrega sozinha.</p>
+          <ol id="labSteps" class="steps"></ol>
+        </section>
+
+        <section class="lab__section">
+          <div class="lab__section-head">
+            <h3>Treinamento</h3>
+            <button id="trainBtn" class="btn btn--primary btn--sm">Treinar modelo</button>
+          </div>
+          <div id="trainProgress" class="progress"><i></i></div>
+          <p id="trainStats" class="lab__stats">Nenhum treino ainda.</p>
+          <div class="charts">
+            <figure><figcaption class="c-loss">Loss <small>(menor = melhor)</small></figcaption><canvas id="lossChart"></canvas></figure>
+            <figure><figcaption class="c-acc">Accuracy <small>(0–100%)</small></figcaption><canvas id="accChart"></canvas></figure>
+          </div>
+        </section>
+
+        <section class="lab__section">
+          <h3>Inspetor de tensores</h3>
+          <p class="lab__hint">O que a rede neural realmente “vê”: só números.</p>
+          <label class="lab__label">Filme <select id="inspectMovie"></select></label>
+          <div id="movieVector"></div>
+          <p class="lab__label">Perfil atual: <b id="userVectorLabel">—</b></p>
+          <div id="userVector"><p class="vec__empty">Escolha um perfil.</p></div>
+        </section>
+
+        <section class="lab__section">
+          <div class="lab__section-head">
+            <h3>Banco de vetores (parte 2)</h3>
+            <button id="recheckVectorsBtn" class="btn btn--ghost btn--sm">Verificar</button>
+          </div>
+          <p class="lab__hint" id="dbStatus">Para conectar: npm run db:up e npm run api. Depois clique em Verificar.</p>
+          <ol id="vectorSteps" class="steps"></ol>
+          <div class="vec-actions">
+            <button id="saveVectorsBtn" class="btn btn--ghost btn--sm">Salvar vetores</button>
+            <button id="searchVectorsBtn" class="btn btn--ghost btn--sm">Buscar parecidos</button>
+            <button id="twoStageBtn" class="btn btn--ghost btn--sm">Buscar + rede neural</button>
+          </div>
+          <div id="vectorOut"></div>
+        </section>
+
+        <section class="lab__section">
+          <h3>Dados</h3>
+          <button id="resetBtn" class="btn btn--ghost btn--sm">Restaurar históricos originais</button>
+        </section>
+      </div>
+    </aside>
+
+    <div id="modal" class="modal" hidden></div>
+    <div id="toasts" class="toasts" aria-live="polite"></div>
+
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,619 @@
+[
+  {
+    "id": 1,
+    "title": "Interestelar",
+    "year": 2014,
+    "genres": [
+      "Ficção Científica",
+      "Drama",
+      "Aventura"
+    ],
+    "duration": 169,
+    "maturity": "10",
+    "popularity": 95,
+    "synopsis": "Um grupo de astronautas atravessa um buraco de minhoca em busca de um novo lar para a humanidade.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/b/bc/Interstellar_film_poster.jpg"
+  },
+  {
+    "id": 2,
+    "title": "A Origem",
+    "year": 2010,
+    "genres": [
+      "Ficção Científica",
+      "Ação",
+      "Suspense"
+    ],
+    "duration": 148,
+    "maturity": "14",
+    "popularity": 93,
+    "synopsis": "Um ladrão que invade sonhos recebe a missão inversa: plantar uma ideia na mente de alguém.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/2/2e/Inception_%282010%29_theatrical_poster.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Matrix",
+    "year": 1999,
+    "genres": [
+      "Ficção Científica",
+      "Ação"
+    ],
+    "duration": 136,
+    "maturity": "14",
+    "popularity": 90,
+    "synopsis": "Um hacker descobre que a realidade é uma simulação e se junta à resistência contra as máquinas.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/d/db/The_Matrix.png"
+  },
+  {
+    "id": 4,
+    "title": "A Chegada",
+    "year": 2016,
+    "genres": [
+      "Ficção Científica",
+      "Drama",
+      "Suspense"
+    ],
+    "duration": 116,
+    "maturity": "12",
+    "popularity": 78,
+    "synopsis": "Uma linguista tenta se comunicar com visitantes alienígenas antes que o mundo entre em guerra.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/d/df/Arrival%2C_Movie_Poster.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Blade Runner 2049",
+    "year": 2017,
+    "genres": [
+      "Ficção Científica",
+      "Drama",
+      "Suspense"
+    ],
+    "duration": 164,
+    "maturity": "14",
+    "popularity": 76,
+    "synopsis": "Um caçador de androides desenterra um segredo capaz de mergulhar a sociedade no caos.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/9/9b/Blade_Runner_2049_poster.png"
+  },
+  {
+    "id": 6,
+    "title": "Duna",
+    "year": 2021,
+    "genres": [
+      "Ficção Científica",
+      "Aventura",
+      "Drama"
+    ],
+    "duration": 155,
+    "maturity": "14",
+    "popularity": 88,
+    "synopsis": "O herdeiro de uma família nobre precisa sobreviver no planeta deserto mais perigoso do universo.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/8/8e/Dune_%282021_film%29.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Perdido em Marte",
+    "year": 2015,
+    "genres": [
+      "Ficção Científica",
+      "Aventura",
+      "Drama"
+    ],
+    "duration": 144,
+    "maturity": "12",
+    "popularity": 80,
+    "synopsis": "Dado como morto, um astronauta usa ciência e bom humor para sobreviver sozinho em Marte.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/c/cd/The_Martian_film_poster.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Toy Story",
+    "year": 1995,
+    "genres": [
+      "Animação",
+      "Família",
+      "Comédia"
+    ],
+    "duration": 81,
+    "maturity": "L",
+    "popularity": 90,
+    "synopsis": "Um caubói de brinquedo vê seu posto de favorito ameaçado pela chegada de um patrulheiro espacial.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/13/Toy_Story.jpg"
+  },
+  {
+    "id": 9,
+    "title": "Divertida Mente",
+    "year": 2015,
+    "genres": [
+      "Animação",
+      "Família",
+      "Comédia",
+      "Drama"
+    ],
+    "duration": 95,
+    "maturity": "L",
+    "popularity": 89,
+    "synopsis": "As emoções de uma menina entram em conflito quando a família se muda para uma nova cidade.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/0/0a/Inside_Out_%282015_film%29_poster.jpg"
+  },
+  {
+    "id": 10,
+    "title": "Shrek",
+    "year": 2001,
+    "genres": [
+      "Animação",
+      "Comédia",
+      "Fantasia",
+      "Família"
+    ],
+    "duration": 90,
+    "maturity": "L",
+    "popularity": 87,
+    "synopsis": "Um ogro rabugento parte para resgatar uma princesa e recuperar a paz do seu pântano.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/7/7b/Shrek_%282001_animated_feature_film%29.jpg"
+  },
+  {
+    "id": 11,
+    "title": "Bob Esponja: O Filme",
+    "year": 2004,
+    "genres": [
+      "Animação",
+      "Comédia",
+      "Família"
+    ],
+    "duration": 87,
+    "maturity": "L",
+    "popularity": 70,
+    "synopsis": "Bob Esponja e Patrick deixam a Fenda do Biquíni para recuperar a coroa do Rei Netuno.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/9/9b/The_SpongeBob_SquarePants_Movie_official_poster.jpg"
+  },
+  {
+    "id": 12,
+    "title": "Rango",
+    "year": 2011,
+    "genres": [
+      "Animação",
+      "Comédia",
+      "Aventura",
+      "Família"
+    ],
+    "duration": 107,
+    "maturity": "10",
+    "popularity": 65,
+    "synopsis": "Um camaleão de estimação vira xerife por acaso numa cidade do velho oeste sem água.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/6/6d/Rango2011Poster.jpg"
+  },
+  {
+    "id": 13,
+    "title": "Viva: A Vida é uma Festa",
+    "year": 2017,
+    "genres": [
+      "Animação",
+      "Família",
+      "Fantasia"
+    ],
+    "duration": 105,
+    "maturity": "L",
+    "popularity": 85,
+    "synopsis": "Um garoto apaixonado por música vai parar na Terra dos Mortos e descobre a história da família.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/9/98/Coco_%282017_film%29_poster.jpg"
+  },
+  {
+    "id": 14,
+    "title": "O Iluminado",
+    "year": 1980,
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "duration": 146,
+    "maturity": "16",
+    "popularity": 82,
+    "synopsis": "O zelador de um hotel isolado no inverno vai sendo tomado por forças sinistras.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/1d/The_Shining_%281980%29_U.K._release_poster_-_The_tide_of_terror_that_swept_America_IS_HERE.jpg"
+  },
+  {
+    "id": 15,
+    "title": "Um Lugar Silencioso",
+    "year": 2018,
+    "genres": [
+      "Terror",
+      "Suspense",
+      "Ficção Científica"
+    ],
+    "duration": 90,
+    "maturity": "14",
+    "popularity": 84,
+    "synopsis": "Uma família vive em silêncio absoluto para se esconder de criaturas que caçam pelo som.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/a/a0/A_Quiet_Place_film_poster.png"
+  },
+  {
+    "id": 16,
+    "title": "Corra!",
+    "year": 2017,
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "duration": 104,
+    "maturity": "16",
+    "popularity": 83,
+    "synopsis": "Um fim de semana na casa dos pais da namorada revela algo muito mais perturbador.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/a/a3/Get_Out_poster.png"
+  },
+  {
+    "id": 17,
+    "title": "Hereditário",
+    "year": 2018,
+    "genres": [
+      "Terror",
+      "Drama"
+    ],
+    "duration": 127,
+    "maturity": "16",
+    "popularity": 74,
+    "synopsis": "Após a morte da avó, uma família começa a desvendar uma herança aterrorizante.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/d/d9/Hereditary.png"
+  },
+  {
+    "id": 18,
+    "title": "Sorria",
+    "year": 2022,
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "duration": 115,
+    "maturity": "16",
+    "popularity": 72,
+    "synopsis": "Uma psiquiatra passa a ser perseguida por uma entidade que se manifesta através de sorrisos.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/7/7f/Smile_%282022_film%29.jpg"
+  },
+  {
+    "id": 19,
+    "title": "It: A Coisa",
+    "year": 2017,
+    "genres": [
+      "Terror",
+      "Fantasia"
+    ],
+    "duration": 135,
+    "maturity": "16",
+    "popularity": 81,
+    "synopsis": "Um grupo de crianças enfrenta um palhaço que se alimenta dos medos da cidade.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/5/5a/It_%282017%29_poster.jpg"
+  },
+  {
+    "id": 20,
+    "title": "O Poderoso Chefão",
+    "year": 1972,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "duration": 175,
+    "maturity": "14",
+    "popularity": 94,
+    "synopsis": "O patriarca de uma família mafiosa transfere o império para o filho mais relutante.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/1c/Godfather_ver1.jpg"
+  },
+  {
+    "id": 21,
+    "title": "Pulp Fiction",
+    "year": 1994,
+    "genres": [
+      "Crime",
+      "Suspense"
+    ],
+    "duration": 154,
+    "maturity": "18",
+    "popularity": 88,
+    "synopsis": "Histórias de gângsteres, boxeadores e assaltantes se cruzam em Los Angeles.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/3/3b/Pulp_Fiction_%281994%29_poster.jpg"
+  },
+  {
+    "id": 22,
+    "title": "Os Infiltrados",
+    "year": 2006,
+    "genres": [
+      "Crime",
+      "Suspense",
+      "Drama"
+    ],
+    "duration": 151,
+    "maturity": "16",
+    "popularity": 85,
+    "synopsis": "Um policial infiltrado na máfia e um mafioso infiltrado na polícia tentam se desmascarar.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/5/50/Departed234.jpg"
+  },
+  {
+    "id": 23,
+    "title": "Seven",
+    "year": 1995,
+    "genres": [
+      "Crime",
+      "Suspense"
+    ],
+    "duration": 127,
+    "maturity": "16",
+    "popularity": 86,
+    "synopsis": "Dois detetives caçam um assassino que usa os sete pecados capitais como roteiro.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/6/68/Seven_%28movie%29_poster.jpg"
+  },
+  {
+    "id": 24,
+    "title": "Parasita",
+    "year": 2019,
+    "genres": [
+      "Drama",
+      "Suspense",
+      "Comédia"
+    ],
+    "duration": 132,
+    "maturity": "16",
+    "popularity": 90,
+    "synopsis": "Uma família pobre se infiltra, um a um, na casa de uma família rica.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/5/53/Parasite_%282019_film%29.png"
+  },
+  {
+    "id": 25,
+    "title": "Top Gun: Maverick",
+    "year": 2022,
+    "genres": [
+      "Ação",
+      "Drama"
+    ],
+    "duration": 131,
+    "maturity": "12",
+    "popularity": 92,
+    "synopsis": "Um piloto veterano treina uma nova geração para uma missão quase impossível.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/13/Top_Gun_Maverick_Poster.jpg"
+  },
+  {
+    "id": 26,
+    "title": "Missão: Impossível – Efeito Fallout",
+    "year": 2018,
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Suspense"
+    ],
+    "duration": 147,
+    "maturity": "14",
+    "popularity": 84,
+    "synopsis": "Uma missão que deu errado obriga um agente a correr contra o tempo para evitar uma catástrofe.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/f/ff/MI_%E2%80%93_Fallout.jpg"
+  },
+  {
+    "id": 27,
+    "title": "Mad Max: Estrada da Fúria",
+    "year": 2015,
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção Científica"
+    ],
+    "duration": 120,
+    "maturity": "16",
+    "popularity": 86,
+    "synopsis": "Num deserto pós-apocalíptico, uma guerreira foge de um tirano com a ajuda de um andarilho.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/6/6e/Mad_Max_Fury_Road.jpg"
+  },
+  {
+    "id": 28,
+    "title": "John Wick",
+    "year": 2014,
+    "genres": [
+      "Ação",
+      "Crime",
+      "Suspense"
+    ],
+    "duration": 101,
+    "maturity": "16",
+    "popularity": 83,
+    "synopsis": "Um assassino aposentado volta à ativa para se vingar de quem tirou o pouco que lhe restava.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/9/98/John_Wick_TeaserPoster.jpg"
+  },
+  {
+    "id": 29,
+    "title": "Gladiador",
+    "year": 2000,
+    "genres": [
+      "Ação",
+      "Drama",
+      "Aventura"
+    ],
+    "duration": 155,
+    "maturity": "14",
+    "popularity": 89,
+    "synopsis": "Traído e escravizado, um general romano luta na arena para vingar sua família.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/f/fb/Gladiator_%282000_film_poster%29.png"
+  },
+  {
+    "id": 30,
+    "title": "Titanic",
+    "year": 1997,
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "duration": 194,
+    "maturity": "12",
+    "popularity": 91,
+    "synopsis": "Dois jovens de classes diferentes se apaixonam a bordo do navio que não podia afundar.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/18/Titanic_%281997_film%29_poster.png"
+  },
+  {
+    "id": 31,
+    "title": "La La Land",
+    "year": 2016,
+    "genres": [
+      "Romance",
+      "Drama",
+      "Comédia"
+    ],
+    "duration": 128,
+    "maturity": "12",
+    "popularity": 85,
+    "synopsis": "Uma atriz e um pianista de jazz tentam conciliar o amor com seus sonhos em Los Angeles.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/a/ab/La_La_Land_%28film%29.png"
+  },
+  {
+    "id": 32,
+    "title": "Questão de Tempo",
+    "year": 2013,
+    "genres": [
+      "Romance",
+      "Comédia",
+      "Drama",
+      "Fantasia"
+    ],
+    "duration": 123,
+    "maturity": "12",
+    "popularity": 79,
+    "synopsis": "Um jovem descobre que pode viajar no tempo e usa o dom para conquistar o amor da sua vida.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/7/7c/About_Time_%282013_film%29_Poster.jpg"
+  },
+  {
+    "id": 33,
+    "title": "Diário de uma Paixão",
+    "year": 2004,
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "duration": 123,
+    "maturity": "12",
+    "popularity": 80,
+    "synopsis": "Um idoso lê para uma mulher a história de um amor de verão que atravessou décadas.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/8/86/Posternotebook.jpg"
+  },
+  {
+    "id": 34,
+    "title": "Como Perder um Homem em 10 Dias",
+    "year": 2003,
+    "genres": [
+      "Romance",
+      "Comédia"
+    ],
+    "duration": 116,
+    "maturity": "12",
+    "popularity": 70,
+    "synopsis": "Uma jornalista e um publicitário entram num jogo de sedução em que os dois querem vencer.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/0/07/HowToLoseAGuyimp.jpg"
+  },
+  {
+    "id": 35,
+    "title": "Curtindo a Vida Adoidado",
+    "year": 1986,
+    "genres": [
+      "Comédia"
+    ],
+    "duration": 103,
+    "maturity": "12",
+    "popularity": 76,
+    "synopsis": "Um estudante carismático mata aula para viver o dia mais épico de sua vida em Chicago.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/9/9b/Ferris_Bueller%27s_Day_Off.jpg"
+  },
+  {
+    "id": 36,
+    "title": "Superbad",
+    "year": 2007,
+    "genres": [
+      "Comédia"
+    ],
+    "duration": 113,
+    "maturity": "16",
+    "popularity": 68,
+    "synopsis": "Dois amigos inseparáveis tentam aproveitar uma última festa antes da faculdade.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/8/8b/Superbad_Poster.png"
+  },
+  {
+    "id": 37,
+    "title": "O Senhor dos Anéis: A Sociedade do Anel",
+    "year": 2001,
+    "genres": [
+      "Fantasia",
+      "Aventura",
+      "Ação"
+    ],
+    "duration": 178,
+    "maturity": "12",
+    "popularity": 93,
+    "synopsis": "Um hobbit recebe a missão de destruir um anel capaz de dominar toda a Terra-média.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/f/fb/Lord_Rings_Fellowship_Ring.jpg"
+  },
+  {
+    "id": 38,
+    "title": "Harry Potter e a Pedra Filosofal",
+    "year": 2001,
+    "genres": [
+      "Fantasia",
+      "Aventura",
+      "Família"
+    ],
+    "duration": 152,
+    "maturity": "L",
+    "popularity": 90,
+    "synopsis": "Um garoto descobre no aniversário de 11 anos que é um bruxo e vai estudar em Hogwarts.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/7/7a/Harry_Potter_and_the_Philosopher%27s_Stone_banner.jpg"
+  },
+  {
+    "id": 39,
+    "title": "Piratas do Caribe: A Maldição do Pérola Negra",
+    "year": 2003,
+    "genres": [
+      "Aventura",
+      "Fantasia",
+      "Ação",
+      "Comédia"
+    ],
+    "duration": 143,
+    "maturity": "12",
+    "popularity": 86,
+    "synopsis": "Um pirata excêntrico e um ferreiro se unem para enfrentar uma tripulação amaldiçoada.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/8/89/Pirates_of_the_Caribbean_-_The_Curse_of_the_Black_Pearl.png"
+  },
+  {
+    "id": 40,
+    "title": "Os Caçadores da Arca Perdida",
+    "year": 1981,
+    "genres": [
+      "Aventura",
+      "Ação"
+    ],
+    "duration": 115,
+    "maturity": "12",
+    "popularity": 84,
+    "synopsis": "Um arqueólogo aventureiro disputa com nazistas uma relíquia de poder lendário.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/4/4c/Raiders_of_the_Lost_Ark.jpg"
+  },
+  {
+    "id": 41,
+    "title": "Forrest Gump",
+    "year": 1994,
+    "genres": [
+      "Drama",
+      "Romance",
+      "Comédia"
+    ],
+    "duration": 142,
+    "maturity": "12",
+    "popularity": 91,
+    "synopsis": "Um homem de coração puro atravessa, sem perceber, os grandes momentos da história americana.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/6/67/Forrest_Gump_poster.jpg"
+  },
+  {
+    "id": 42,
+    "title": "O Show de Truman",
+    "year": 1998,
+    "genres": [
+      "Drama",
+      "Comédia",
+      "Ficção Científica"
+    ],
+    "duration": 103,
+    "maturity": "12",
+    "popularity": 83,
+    "synopsis": "Um homem descobre que toda a sua vida é um reality show transmitido para o mundo inteiro.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/c/cd/Trumanshow.jpg"
+  }
+]

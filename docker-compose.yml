@@ -1,0 +1,20 @@
+# Postgres + extensão pgvector. Só aceita conexões desta máquina (127.0.0.1).
+name: ace
+services:
+  db:
+    image: pgvector/pgvector:0.8.1-pg17
+    environment:
+      POSTGRES_USER: ace
+      POSTGRES_DB: ace
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?crie o .env a partir do .env.example}
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - ace-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ace -d ace"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+volumes:
+  ace-db:
