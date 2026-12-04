@@ -13,13 +13,78 @@
 
 import { todo } from './todo.js'
 
+const normalize = (value, min, max) => (value - min) / ((max - min) || 1)
+
 // ETAPA 1
 // Recebe: o catálogo e os usuários.
 // Devolve: um objeto com tudo que você vai precisar consultar depois.
 //   Obrigatório: `dimensions` (inteiro), quantos números descrevem UM filme.
 //   O resto do objeto é projeto seu.
 export function buildContext(movies, users) {
-  todo('buildContext', 1)
+  debugger
+
+  // Ta.. quais informacoes vou precisar no contexto
+
+
+  // Filme
+  const maxMovieDuration     = Math.max(...movies.map(m => m.duration))
+  const minMovieDuration     = Math.min(...movies.map(m => m.duration))
+
+  const genres = [...new Set(movies.flatMap(m => m.genres))].sort()
+  const genresWithIndex = Object.fromEntries(genres.map((genre, index) => [genre, index]))
+
+  const maxPopularity = Math.max(...movies.map(m => m.popularity))
+  const minPopularity = Math.min(...movies.map(m => m.popularity))
+
+  const maxYear = Math.max(...movies.map(m => m.year))
+  const minYear = Math.min(...movies.map(m => m.year))
+
+  // Usuario
+  const maxUserAge = Math.max(...users.map(u => u.age))
+  const minUserAge = Math.min(...users.map(u => u.age))
+  const averageUserAge = users.reduce((acc, u) => acc + u.age, 0) / users.length
+
+  const ageSums = {}
+  const ageCounts = {}
+
+  // Computar a media de idades dos usuarios por filme
+  debugger
+  users.forEach(user => {
+      user.history.forEach(m => {
+          ageSums[m.movieId] = (ageSums[m.movieId] || 0) + user.age
+          ageCounts[m.movieId] = (ageCounts[m.movieId] || 0) + 1
+      })
+  })
+
+  const averageAgePerMovie = Object.fromEntries(
+      movies.map(movie => {
+          const avg = ageCounts[movie.id] ?
+              ageSums[movie.id] / ageCounts[movie.id] :
+              averageUserAge
+
+          return [movie.id, normalize(avg, minUserAge, maxUserAge)]
+      })
+  )
+
+  const moviesWithIndex = Object.fromEntries(movies.map((movie, index) => [movie.id, index]))
+  
+
+  return {
+    movies,
+    users,
+    maxMovieDuration,
+    minMovieDuration,
+    genres,
+    genresWithIndex,
+    maxPopularity,
+    minPopularity,
+    maxYear,
+    minYear,
+    averageAgePerMovie,
+    // idade + duration + popularity + year + generos
+    dimensions: 1 + 1 + 1 + 1 + genres.length
+  }
+  
 }
 
 // ETAPA 2
