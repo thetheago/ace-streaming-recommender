@@ -12,6 +12,7 @@
     "db:psql": "docker compose exec db psql -U ace"
   },
   "devDependencies": {
+    "@tensorflow/tfjs": "^4.22.0",
     "browser-sync": "^3.0.4"
   },
   "dependencies": {
