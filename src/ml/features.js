@@ -21,7 +21,6 @@ const normalize = (value, min, max) => (value - min) / ((max - min) || 1)
 //   Obrigatório: `dimensions` (inteiro), quantos números descrevem UM filme.
 //   O resto do objeto é projeto seu.
 export function buildContext(movies, users) {
-  debugger
 
   // Ta.. quais informacoes vou precisar no contexto
 
@@ -48,7 +47,6 @@ export function buildContext(movies, users) {
   const ageCounts = {}
 
   // Computar a media de idades dos usuarios por filme
-  debugger
   users.forEach(user => {
       user.history.forEach(m => {
           ageSums[m.movieId] = (ageSums[m.movieId] || 0) + user.age
@@ -68,7 +66,6 @@ export function buildContext(movies, users) {
 
   const moviesWithIndex = Object.fromEntries(movies.map((movie, index) => [movie.id, index]))
   
-
   return {
     movies,
     users,
@@ -81,7 +78,8 @@ export function buildContext(movies, users) {
     maxYear,
     minYear,
     averageAgePerMovie,
-    // idade + duration + popularity + year + generos
+    moviesWithIndex,
+    // age + duration + popularity + year + genres
     dimensions: 1 + 1 + 1 + 1 + genres.length
   }
   
@@ -91,7 +89,25 @@ export function buildContext(movies, users) {
 // Recebe: um filme e o seu contexto.
 // Devolve: tf.Tensor1D com ctx.dimensions posições.
 export function encodeMovie(movie, ctx) {
-  todo('encodeMovie', 2)
+  
+
+  // Antes: mas mudamos pq criar tensor aloca coisa na GPU e o GB nao coleta sozinho, com o exmeplo abaixo cria um tensor somente
+
+  // const age        = tf.tensor1d([ctx.averageAgePerMovie[movie.id]]);
+  // const duration   = tf.tensor1d([normalize(movie.duration, ctx.minMovieDuration, ctx.maxMovieDuration)]);
+  // const popularity = tf.tensor1d([normalize(movie.popularity, ctx.minPopularity, ctx.maxPopularity)]);
+  // const year       = tf.tensor1d([normalize(movie.year, ctx.minYear, ctx.maxYear)]);
+  // const genres     = tf.tensor1d(ctx.genres.map(genre => movie.genres.includes(genre) ? 1 : 0));
+
+  // return tf.concat1d([age, duration, popularity, year, genres]);
+
+  const age = ctx.averageAgePerMovie[movie.id];
+  const duration = normalize(movie.duration, ctx.minMovieDuration, ctx.maxMovieDuration);
+  const popularity = normalize(movie.popularity, ctx.minPopularity, ctx.maxPopularity);
+  const year = normalize(movie.year, ctx.minYear, ctx.maxYear);
+  const genres = ctx.genres.map(genre => movie.genres.includes(genre) ? 1 : 0);
+
+  return tf.tensor1d([age, duration, popularity, year, ...genres]);
 }
 
 // OPCIONAL: nomes das posições do vetor, na ordem em que você as montou (string[]).
