@@ -69,6 +69,7 @@ export function buildContext(movies, users) {
   return {
     indexedMovies,
     users,
+    movies,
     maxMovieDuration,
     minMovieDuration,
     genres,
@@ -176,5 +177,36 @@ export function encodeUser(user, ctx) {
 //   ys: tf.Tensor2D, a resposta certa de cada exemplo
 //   inputDim: quantas colunas xs tem
 export function createTrainingData(ctx) {
-  todo('createTrainingData', 4)
+  const inputs  = []
+  const results = []
+
+  ctx.users
+    .filter(user => user.history.length > 0)
+    .forEach(user => {
+      let userVector = encodeUser(user, ctx)
+      let userProfile = userVector.dataSync()
+      userVector.dispose()
+
+
+      // Percorre o HISTÓRICO (e não o catálogo): cada item já traz o filme e a
+      // nota, então não precisamos procurar nada. O lookup no indexedMovies é
+      // direto pela chave, em vez de varrer a lista inteira (filter/some/find).
+      user.history.forEach(({ movieId, rating }) => {
+        const movieVector = encodeMovie(ctx.indexedMovies[movieId], ctx)
+        const movieProfile = movieVector.dataSync()
+        movieVector.dispose()
+
+        inputs.push([...userProfile, ...movieProfile])
+        results.push(normalize(rating, 1, 5))
+      })
+    })
+
+  return {
+      xs: tf.tensor2d(inputs),
+      ys: tf.tensor2d(results, [results.length, 1]),
+      inputDim: ctx.dimensions * 2
+      // tamanho = userVector + movieVector
+  }
+
+
 }
