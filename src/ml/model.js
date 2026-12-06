@@ -19,7 +19,19 @@ export const TRAINING_CONFIG = {
 // Recebe: quantos números entram na rede.
 // Devolve: um modelo do TensorFlow.js pronto para ser treinado.
 export function createModel(inputDim) {
-  todo('createModel', 5)
+  
+  const model = tf.sequential();
+
+  model.add(tf.layers.dense({ inputShape: [inputDim], units: 32, activation: 'relu' }));
+  model.add(tf.layers.dense({ units: 1, activation: 'sigmoid' }));
+
+  model.compile({
+    optimizer: tf.train.adam(0.01),
+    loss: 'meanSquaredError',
+    metrics: ['mae']
+  })
+
+  return model
 }
 
 // ETAPA 6

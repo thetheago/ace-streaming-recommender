@@ -168,9 +168,25 @@ meio: quanta capacidade a rede tem e como ela mede o próprio erro.
 
 **Perguntas**
 - Quantas saídas sua pergunta pede? Em que faixa? Como garantir essa faixa?
+R: 1 saida, faixa de 0 a 1, ja ta garantida no createTrainingData
+R2: o createTrainingData garante o GABARITO. O chute do modelo (x·w + bias) pode dar qualquer
+número, porque pesos e bias podem ser negativos. Quem garante 0–1 no chute é a ativação
+sigmoid na última camada.
 - Se todas as camadas só multiplicam e somam, o que se ganha empilhando várias?
+R: que?
+R2: sem ativação, camadas empilhadas colapsam numa conta reta só (3·(2x+1)+4 = 6x+7), que
+só expressa "quanto mais, melhor". Com ReLU entre as camadas, cada uma "dobra" a conta e a
+rede consegue aprender gostos tipo morro (Ana gosta de ~2h, nem curto nem longo).
 - Como medir o erro desse tipo de resposta? Quem decide como corrigir os pesos?
+R: nao sei, oq sao pesos aq?
+R2: mede o erro a loss MSE: (chute − gabarito)², média de todos. A nota tem ordem e distância,
+então errar por pouco (4 em vez de 5) deve custar menos que errar feio (1). Quem corrige os pesos
+é o otimizador (Adam): usa o gradiente para descer a loss; a learning rate é o tamanho do passo.
 - Quantos parâmetros terá? Compare com o número de exemplos. Isso preocupa?
+R: como assim parametros
+R2: parâmetro = cada número que o treino ajusta (pesos + bias). Um neurônio com 32 entradas
+tem 32 pesos + 1 bias = 33. Muitos parâmetros para poucos exemplos (54) preocupa: o modelo
+DECORA em vez de aprender (overfitting) e erra em filme novo. Com poucos dados, rede pequena.
 
 **Estude:** camadas, funções de ativação, função de perda, otimizador.
 
