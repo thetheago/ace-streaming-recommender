@@ -64,10 +64,10 @@ export function buildContext(movies, users) {
       })
   )
 
-  const moviesWithIndex = Object.fromEntries(movies.map((movie, index) => [movie.id, index]))
-  
+  const indexedMovies = Object.fromEntries(movies.map(movie => [movie.id, movie]))
+
   return {
-    movies,
+    indexedMovies,
     users,
     maxMovieDuration,
     minMovieDuration,
@@ -77,8 +77,10 @@ export function buildContext(movies, users) {
     minPopularity,
     maxYear,
     minYear,
+    maxUserAge,
+    minUserAge,
+    averageUserAge,
     averageAgePerMovie,
-    moviesWithIndex,
     // age + duration + popularity + year + genres
     dimensions: 1 + 1 + 1 + 1 + genres.length
   }
@@ -93,7 +95,6 @@ export function encodeMovie(movie, ctx) {
 
   // Antes: mas mudamos pq criar tensor aloca coisa na GPU e o GB nao coleta sozinho, com o exmeplo abaixo cria um tensor somente
 
-  // const age        = tf.tensor1d([ctx.averageAgePerMovie[movie.id]]);
   // const duration   = tf.tensor1d([normalize(movie.duration, ctx.minMovieDuration, ctx.maxMovieDuration)]);
   // const popularity = tf.tensor1d([normalize(movie.popularity, ctx.minPopularity, ctx.maxPopularity)]);
   // const year       = tf.tensor1d([normalize(movie.year, ctx.minYear, ctx.maxYear)]);
@@ -120,7 +121,52 @@ export function featureNames(ctx) {
 // Recebe: um usuário (com histórico cheio OU vazio) e o contexto.
 // Devolve: tf.Tensor1D, sempre do mesmo tamanho.
 export function encodeUser(user, ctx) {
-  todo('encodeUser', 3)
+  
+  const age = normalize(user.age, ctx.minUserAge, ctx.maxUserAge);
+
+  if (user.history.length === 0) {
+    // age + duration + popularity + year + genres
+
+    const duration   = normalize((ctx.maxMovieDuration + ctx.minMovieDuration) / 2, ctx.minMovieDuration, ctx.maxMovieDuration);
+    const popularity = normalize((ctx.maxPopularity + ctx.minPopularity) / 2, ctx.minPopularity, ctx.maxPopularity);
+    const year       = normalize((ctx.maxYear + ctx.minYear) / 2, ctx.minYear, ctx.maxYear);
+    const genres     = ctx.genres.map(() => 0);
+
+    return tf.tensor1d([age, duration, popularity, year, ...genres]);
+  }
+
+  // Média PONDERADA pela nota: cada filme conta proporcionalmente ao quanto o
+  // usuário gostou dele. Um filme com nota 1 quase não puxa o perfil; um com
+  // nota 5 puxa bastante. (Média simples trataria o filme odiado igual aos outros.)
+  //
+  // Fazemos a conta com arrays comuns (e não com tensores) pelo mesmo motivo do
+  // encodeMovie: o garbage collector cuida dos arrays, e no final criamos UM
+  // único tensor, o que devolvemos.
+  const weightedSums = new Array(ctx.dimensions).fill(0) // soma de (valor × nota), por coluna
+  let ratingSum = 0                                     // soma das notas (o "peso total")
+
+  for (const { movieId, rating } of user.history) {
+    const movieTensor = encodeMovie(ctx.indexedMovies[movieId], ctx)
+    const values = movieTensor.dataSync() // copia os 16 números do tensor para um array comum
+    movieTensor.dispose()                 // recebemos o tensor do encodeMovie, então somos nós que liberamos
+
+    values.forEach((value, column) => {
+      weightedSums[column] += value * rating
+    })
+    ratingSum += rating
+  }
+
+  // Divide pela SOMA das notas (não pela quantidade de filmes): assim o resultado
+  // continua na escala 0–1, como se as notas fossem "quantas vezes" o filme conta.
+  const profile = weightedSums.map(sum => sum / ratingSum)
+
+  // f0 do filme é a idade do PÚBLICO; no usuário, trocamos pela idade DELE,
+  // na mesma régua (min/max de usuários), para as posições significarem o mesmo.
+  profile[0] = age
+
+  // limitação conhecida: o perfil usa TODOS os filmes do histórico, inclusive o
+  // que depois vira gabarito no treino (etapa 4). Versão "de livro": separar o histórico.
+  return tf.tensor1d(profile)
 }
 
 // ETAPA 4
