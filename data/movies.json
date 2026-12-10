@@ -1,619 +1,2949 @@
 [
-  {
-    "id": 1,
-    "title": "Interestelar",
-    "year": 2014,
-    "genres": [
-      "Ficção Científica",
-      "Drama",
-      "Aventura"
-    ],
-    "duration": 169,
-    "maturity": "10",
-    "popularity": 95,
-    "synopsis": "Um grupo de astronautas atravessa um buraco de minhoca em busca de um novo lar para a humanidade.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/b/bc/Interstellar_film_poster.jpg"
-  },
-  {
-    "id": 2,
-    "title": "A Origem",
-    "year": 2010,
-    "genres": [
-      "Ficção Científica",
-      "Ação",
-      "Suspense"
-    ],
-    "duration": 148,
-    "maturity": "14",
-    "popularity": 93,
-    "synopsis": "Um ladrão que invade sonhos recebe a missão inversa: plantar uma ideia na mente de alguém.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/2/2e/Inception_%282010%29_theatrical_poster.jpg"
-  },
-  {
-    "id": 3,
-    "title": "Matrix",
-    "year": 1999,
-    "genres": [
-      "Ficção Científica",
-      "Ação"
-    ],
-    "duration": 136,
-    "maturity": "14",
-    "popularity": 90,
-    "synopsis": "Um hacker descobre que a realidade é uma simulação e se junta à resistência contra as máquinas.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/d/db/The_Matrix.png"
-  },
-  {
-    "id": 4,
-    "title": "A Chegada",
-    "year": 2016,
-    "genres": [
-      "Ficção Científica",
-      "Drama",
-      "Suspense"
-    ],
-    "duration": 116,
-    "maturity": "12",
-    "popularity": 78,
-    "synopsis": "Uma linguista tenta se comunicar com visitantes alienígenas antes que o mundo entre em guerra.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/d/df/Arrival%2C_Movie_Poster.jpg"
-  },
-  {
-    "id": 5,
-    "title": "Blade Runner 2049",
-    "year": 2017,
-    "genres": [
-      "Ficção Científica",
-      "Drama",
-      "Suspense"
-    ],
-    "duration": 164,
-    "maturity": "14",
-    "popularity": 76,
-    "synopsis": "Um caçador de androides desenterra um segredo capaz de mergulhar a sociedade no caos.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/9/9b/Blade_Runner_2049_poster.png"
-  },
-  {
-    "id": 6,
-    "title": "Duna",
-    "year": 2021,
-    "genres": [
-      "Ficção Científica",
-      "Aventura",
-      "Drama"
-    ],
-    "duration": 155,
-    "maturity": "14",
-    "popularity": 88,
-    "synopsis": "O herdeiro de uma família nobre precisa sobreviver no planeta deserto mais perigoso do universo.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/8/8e/Dune_%282021_film%29.jpg"
-  },
-  {
-    "id": 7,
-    "title": "Perdido em Marte",
-    "year": 2015,
-    "genres": [
-      "Ficção Científica",
-      "Aventura",
-      "Drama"
-    ],
-    "duration": 144,
-    "maturity": "12",
-    "popularity": 80,
-    "synopsis": "Dado como morto, um astronauta usa ciência e bom humor para sobreviver sozinho em Marte.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/c/cd/The_Martian_film_poster.jpg"
-  },
-  {
-    "id": 8,
-    "title": "Toy Story",
-    "year": 1995,
-    "genres": [
-      "Animação",
-      "Família",
-      "Comédia"
-    ],
-    "duration": 81,
-    "maturity": "L",
-    "popularity": 90,
-    "synopsis": "Um caubói de brinquedo vê seu posto de favorito ameaçado pela chegada de um patrulheiro espacial.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/1/13/Toy_Story.jpg"
-  },
-  {
-    "id": 9,
-    "title": "Divertida Mente",
-    "year": 2015,
-    "genres": [
-      "Animação",
-      "Família",
-      "Comédia",
-      "Drama"
-    ],
-    "duration": 95,
-    "maturity": "L",
-    "popularity": 89,
-    "synopsis": "As emoções de uma menina entram em conflito quando a família se muda para uma nova cidade.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/0/0a/Inside_Out_%282015_film%29_poster.jpg"
-  },
-  {
-    "id": 10,
-    "title": "Shrek",
-    "year": 2001,
-    "genres": [
-      "Animação",
-      "Comédia",
-      "Fantasia",
-      "Família"
-    ],
-    "duration": 90,
-    "maturity": "L",
-    "popularity": 87,
-    "synopsis": "Um ogro rabugento parte para resgatar uma princesa e recuperar a paz do seu pântano.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/7/7b/Shrek_%282001_animated_feature_film%29.jpg"
-  },
-  {
-    "id": 11,
-    "title": "Bob Esponja: O Filme",
-    "year": 2004,
-    "genres": [
-      "Animação",
-      "Comédia",
-      "Família"
-    ],
-    "duration": 87,
-    "maturity": "L",
-    "popularity": 70,
-    "synopsis": "Bob Esponja e Patrick deixam a Fenda do Biquíni para recuperar a coroa do Rei Netuno.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/9/9b/The_SpongeBob_SquarePants_Movie_official_poster.jpg"
-  },
-  {
-    "id": 12,
-    "title": "Rango",
-    "year": 2011,
-    "genres": [
-      "Animação",
-      "Comédia",
-      "Aventura",
-      "Família"
-    ],
-    "duration": 107,
-    "maturity": "10",
-    "popularity": 65,
-    "synopsis": "Um camaleão de estimação vira xerife por acaso numa cidade do velho oeste sem água.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/6/6d/Rango2011Poster.jpg"
-  },
-  {
-    "id": 13,
-    "title": "Viva: A Vida é uma Festa",
-    "year": 2017,
-    "genres": [
-      "Animação",
-      "Família",
-      "Fantasia"
-    ],
-    "duration": 105,
-    "maturity": "L",
-    "popularity": 85,
-    "synopsis": "Um garoto apaixonado por música vai parar na Terra dos Mortos e descobre a história da família.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/9/98/Coco_%282017_film%29_poster.jpg"
-  },
-  {
-    "id": 14,
-    "title": "O Iluminado",
-    "year": 1980,
-    "genres": [
-      "Terror",
-      "Suspense"
-    ],
-    "duration": 146,
-    "maturity": "16",
-    "popularity": 82,
-    "synopsis": "O zelador de um hotel isolado no inverno vai sendo tomado por forças sinistras.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/1/1d/The_Shining_%281980%29_U.K._release_poster_-_The_tide_of_terror_that_swept_America_IS_HERE.jpg"
-  },
-  {
-    "id": 15,
-    "title": "Um Lugar Silencioso",
-    "year": 2018,
-    "genres": [
-      "Terror",
-      "Suspense",
-      "Ficção Científica"
-    ],
-    "duration": 90,
-    "maturity": "14",
-    "popularity": 84,
-    "synopsis": "Uma família vive em silêncio absoluto para se esconder de criaturas que caçam pelo som.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/a/a0/A_Quiet_Place_film_poster.png"
-  },
-  {
-    "id": 16,
-    "title": "Corra!",
-    "year": 2017,
-    "genres": [
-      "Terror",
-      "Suspense"
-    ],
-    "duration": 104,
-    "maturity": "16",
-    "popularity": 83,
-    "synopsis": "Um fim de semana na casa dos pais da namorada revela algo muito mais perturbador.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/a/a3/Get_Out_poster.png"
-  },
-  {
-    "id": 17,
-    "title": "Hereditário",
-    "year": 2018,
-    "genres": [
-      "Terror",
-      "Drama"
-    ],
-    "duration": 127,
-    "maturity": "16",
-    "popularity": 74,
-    "synopsis": "Após a morte da avó, uma família começa a desvendar uma herança aterrorizante.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/d/d9/Hereditary.png"
-  },
-  {
-    "id": 18,
-    "title": "Sorria",
-    "year": 2022,
-    "genres": [
-      "Terror",
-      "Suspense"
-    ],
-    "duration": 115,
-    "maturity": "16",
-    "popularity": 72,
-    "synopsis": "Uma psiquiatra passa a ser perseguida por uma entidade que se manifesta através de sorrisos.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/7/7f/Smile_%282022_film%29.jpg"
-  },
-  {
-    "id": 19,
-    "title": "It: A Coisa",
-    "year": 2017,
-    "genres": [
-      "Terror",
-      "Fantasia"
-    ],
-    "duration": 135,
-    "maturity": "16",
-    "popularity": 81,
-    "synopsis": "Um grupo de crianças enfrenta um palhaço que se alimenta dos medos da cidade.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/5/5a/It_%282017%29_poster.jpg"
-  },
-  {
-    "id": 20,
-    "title": "O Poderoso Chefão",
-    "year": 1972,
-    "genres": [
-      "Crime",
-      "Drama"
-    ],
-    "duration": 175,
-    "maturity": "14",
-    "popularity": 94,
-    "synopsis": "O patriarca de uma família mafiosa transfere o império para o filho mais relutante.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/1/1c/Godfather_ver1.jpg"
-  },
-  {
-    "id": 21,
-    "title": "Pulp Fiction",
-    "year": 1994,
-    "genres": [
-      "Crime",
-      "Suspense"
-    ],
-    "duration": 154,
-    "maturity": "18",
-    "popularity": 88,
-    "synopsis": "Histórias de gângsteres, boxeadores e assaltantes se cruzam em Los Angeles.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/3/3b/Pulp_Fiction_%281994%29_poster.jpg"
-  },
-  {
-    "id": 22,
-    "title": "Os Infiltrados",
-    "year": 2006,
-    "genres": [
-      "Crime",
-      "Suspense",
-      "Drama"
-    ],
-    "duration": 151,
-    "maturity": "16",
-    "popularity": 85,
-    "synopsis": "Um policial infiltrado na máfia e um mafioso infiltrado na polícia tentam se desmascarar.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/5/50/Departed234.jpg"
-  },
-  {
-    "id": 23,
-    "title": "Seven",
-    "year": 1995,
-    "genres": [
-      "Crime",
-      "Suspense"
-    ],
-    "duration": 127,
-    "maturity": "16",
-    "popularity": 86,
-    "synopsis": "Dois detetives caçam um assassino que usa os sete pecados capitais como roteiro.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/6/68/Seven_%28movie%29_poster.jpg"
-  },
-  {
-    "id": 24,
-    "title": "Parasita",
-    "year": 2019,
-    "genres": [
-      "Drama",
-      "Suspense",
-      "Comédia"
-    ],
-    "duration": 132,
-    "maturity": "16",
-    "popularity": 90,
-    "synopsis": "Uma família pobre se infiltra, um a um, na casa de uma família rica.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/5/53/Parasite_%282019_film%29.png"
-  },
-  {
-    "id": 25,
-    "title": "Top Gun: Maverick",
-    "year": 2022,
-    "genres": [
-      "Ação",
-      "Drama"
-    ],
-    "duration": 131,
-    "maturity": "12",
-    "popularity": 92,
-    "synopsis": "Um piloto veterano treina uma nova geração para uma missão quase impossível.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/1/13/Top_Gun_Maverick_Poster.jpg"
-  },
-  {
-    "id": 26,
-    "title": "Missão: Impossível – Efeito Fallout",
-    "year": 2018,
-    "genres": [
-      "Ação",
-      "Aventura",
-      "Suspense"
-    ],
-    "duration": 147,
-    "maturity": "14",
-    "popularity": 84,
-    "synopsis": "Uma missão que deu errado obriga um agente a correr contra o tempo para evitar uma catástrofe.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/f/ff/MI_%E2%80%93_Fallout.jpg"
-  },
-  {
-    "id": 27,
-    "title": "Mad Max: Estrada da Fúria",
-    "year": 2015,
-    "genres": [
-      "Ação",
-      "Aventura",
-      "Ficção Científica"
-    ],
-    "duration": 120,
-    "maturity": "16",
-    "popularity": 86,
-    "synopsis": "Num deserto pós-apocalíptico, uma guerreira foge de um tirano com a ajuda de um andarilho.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/6/6e/Mad_Max_Fury_Road.jpg"
-  },
-  {
-    "id": 28,
-    "title": "John Wick",
-    "year": 2014,
-    "genres": [
-      "Ação",
-      "Crime",
-      "Suspense"
-    ],
-    "duration": 101,
-    "maturity": "16",
-    "popularity": 83,
-    "synopsis": "Um assassino aposentado volta à ativa para se vingar de quem tirou o pouco que lhe restava.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/9/98/John_Wick_TeaserPoster.jpg"
-  },
-  {
-    "id": 29,
-    "title": "Gladiador",
-    "year": 2000,
-    "genres": [
-      "Ação",
-      "Drama",
-      "Aventura"
-    ],
-    "duration": 155,
-    "maturity": "14",
-    "popularity": 89,
-    "synopsis": "Traído e escravizado, um general romano luta na arena para vingar sua família.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/f/fb/Gladiator_%282000_film_poster%29.png"
-  },
-  {
-    "id": 30,
-    "title": "Titanic",
-    "year": 1997,
-    "genres": [
-      "Romance",
-      "Drama"
-    ],
-    "duration": 194,
-    "maturity": "12",
-    "popularity": 91,
-    "synopsis": "Dois jovens de classes diferentes se apaixonam a bordo do navio que não podia afundar.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/1/18/Titanic_%281997_film%29_poster.png"
-  },
-  {
-    "id": 31,
-    "title": "La La Land",
-    "year": 2016,
-    "genres": [
-      "Romance",
-      "Drama",
-      "Comédia"
-    ],
-    "duration": 128,
-    "maturity": "12",
-    "popularity": 85,
-    "synopsis": "Uma atriz e um pianista de jazz tentam conciliar o amor com seus sonhos em Los Angeles.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/a/ab/La_La_Land_%28film%29.png"
-  },
-  {
-    "id": 32,
-    "title": "Questão de Tempo",
-    "year": 2013,
-    "genres": [
-      "Romance",
-      "Comédia",
-      "Drama",
-      "Fantasia"
-    ],
-    "duration": 123,
-    "maturity": "12",
-    "popularity": 79,
-    "synopsis": "Um jovem descobre que pode viajar no tempo e usa o dom para conquistar o amor da sua vida.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/7/7c/About_Time_%282013_film%29_Poster.jpg"
-  },
-  {
-    "id": 33,
-    "title": "Diário de uma Paixão",
-    "year": 2004,
-    "genres": [
-      "Romance",
-      "Drama"
-    ],
-    "duration": 123,
-    "maturity": "12",
-    "popularity": 80,
-    "synopsis": "Um idoso lê para uma mulher a história de um amor de verão que atravessou décadas.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/8/86/Posternotebook.jpg"
-  },
-  {
-    "id": 34,
-    "title": "Como Perder um Homem em 10 Dias",
-    "year": 2003,
-    "genres": [
-      "Romance",
-      "Comédia"
-    ],
-    "duration": 116,
-    "maturity": "12",
-    "popularity": 70,
-    "synopsis": "Uma jornalista e um publicitário entram num jogo de sedução em que os dois querem vencer.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/0/07/HowToLoseAGuyimp.jpg"
-  },
-  {
-    "id": 35,
-    "title": "Curtindo a Vida Adoidado",
-    "year": 1986,
-    "genres": [
-      "Comédia"
-    ],
-    "duration": 103,
-    "maturity": "12",
-    "popularity": 76,
-    "synopsis": "Um estudante carismático mata aula para viver o dia mais épico de sua vida em Chicago.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/9/9b/Ferris_Bueller%27s_Day_Off.jpg"
-  },
-  {
-    "id": 36,
-    "title": "Superbad",
-    "year": 2007,
-    "genres": [
-      "Comédia"
-    ],
-    "duration": 113,
-    "maturity": "16",
-    "popularity": 68,
-    "synopsis": "Dois amigos inseparáveis tentam aproveitar uma última festa antes da faculdade.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/8/8b/Superbad_Poster.png"
-  },
-  {
-    "id": 37,
-    "title": "O Senhor dos Anéis: A Sociedade do Anel",
-    "year": 2001,
-    "genres": [
-      "Fantasia",
-      "Aventura",
-      "Ação"
-    ],
-    "duration": 178,
-    "maturity": "12",
-    "popularity": 93,
-    "synopsis": "Um hobbit recebe a missão de destruir um anel capaz de dominar toda a Terra-média.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/f/fb/Lord_Rings_Fellowship_Ring.jpg"
-  },
-  {
-    "id": 38,
-    "title": "Harry Potter e a Pedra Filosofal",
-    "year": 2001,
-    "genres": [
-      "Fantasia",
-      "Aventura",
-      "Família"
-    ],
-    "duration": 152,
-    "maturity": "L",
-    "popularity": 90,
-    "synopsis": "Um garoto descobre no aniversário de 11 anos que é um bruxo e vai estudar em Hogwarts.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/7/7a/Harry_Potter_and_the_Philosopher%27s_Stone_banner.jpg"
-  },
-  {
-    "id": 39,
-    "title": "Piratas do Caribe: A Maldição do Pérola Negra",
-    "year": 2003,
-    "genres": [
-      "Aventura",
-      "Fantasia",
-      "Ação",
-      "Comédia"
-    ],
-    "duration": 143,
-    "maturity": "12",
-    "popularity": 86,
-    "synopsis": "Um pirata excêntrico e um ferreiro se unem para enfrentar uma tripulação amaldiçoada.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/8/89/Pirates_of_the_Caribbean_-_The_Curse_of_the_Black_Pearl.png"
-  },
-  {
-    "id": 40,
-    "title": "Os Caçadores da Arca Perdida",
-    "year": 1981,
-    "genres": [
-      "Aventura",
-      "Ação"
-    ],
-    "duration": 115,
-    "maturity": "12",
-    "popularity": 84,
-    "synopsis": "Um arqueólogo aventureiro disputa com nazistas uma relíquia de poder lendário.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/4/4c/Raiders_of_the_Lost_Ark.jpg"
-  },
-  {
-    "id": 41,
-    "title": "Forrest Gump",
-    "year": 1994,
-    "genres": [
-      "Drama",
-      "Romance",
-      "Comédia"
-    ],
-    "duration": 142,
-    "maturity": "12",
-    "popularity": 91,
-    "synopsis": "Um homem de coração puro atravessa, sem perceber, os grandes momentos da história americana.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/6/67/Forrest_Gump_poster.jpg"
-  },
-  {
-    "id": 42,
-    "title": "O Show de Truman",
-    "year": 1998,
-    "genres": [
-      "Drama",
-      "Comédia",
-      "Ficção Científica"
-    ],
-    "duration": 103,
-    "maturity": "12",
-    "popularity": 83,
-    "synopsis": "Um homem descobre que toda a sua vida é um reality show transmitido para o mundo inteiro.",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/c/cd/Trumanshow.jpg"
-  }
+ {
+  "id": 356,
+  "title": "Forrest Gump",
+  "year": 1994,
+  "genres": [
+   "Comédia",
+   "Drama",
+   "Romance"
+  ],
+  "duration": 142,
+  "maturity": null,
+  "popularity": 48.31,
+  "synopsis": "A man with a low IQ has accomplished great things in his life and been present during significant historic events - in each case, far exceeding what anyone imagined he could do. Yet, despite all the things he has attained, his one true love eludes him. 'Forrest Gump' is the story of a man who rose above his challenges, and who proved that determination, courage, and love are more important than ability.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/6/67/Forrest_Gump_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 296,
+  "title": "Pulp Fiction",
+  "year": 1994,
+  "genres": [
+   "Suspense",
+   "Crime"
+  ],
+  "duration": 154,
+  "maturity": null,
+  "popularity": 140.95,
+  "synopsis": "A burger-loving hit man, his philosophical partner, a drug-addled gangster's moll and a washed-up boxer converge in this sprawling, comedic crime caper. Their adventures unfurl in three stories that ingeniously trip back and forth in time.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/3/3b/Pulp_Fiction_%281994%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 318,
+  "title": "The Shawshank Redemption",
+  "year": 1994,
+  "genres": [
+   "Drama",
+   "Crime"
+  ],
+  "duration": 142,
+  "maturity": null,
+  "popularity": 51.65,
+  "synopsis": "Framed in the 1940s for the double murder of his wife and her lover, upstanding banker Andy Dufresne begins a new life at the Shawshank prison, where he puts his accounting skills to work for an amoral warden. During his long stretch in prison, Dufresne comes to be admired by the other inmates -- including an older prisoner named Red -- for his integrity and unquenchable sense of hope.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/8/81/ShawshankRedemptionMoviePoster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 593,
+  "title": "The Silence of the Lambs",
+  "year": 1991,
+  "genres": [
+   "Crime",
+   "Drama",
+   "Suspense"
+  ],
+  "duration": 119,
+  "maturity": null,
+  "popularity": 4.31,
+  "synopsis": "FBI trainee, Clarice Starling ventures into a maximum-security asylum to pick the diseased brain of Hannibal Lecter, a psychiatrist turned homicidal cannibal. Starling needs clues to help her capture a serial killer. but her Faustian relationship with Lecter soon leads to his escape, and now two deranged killers are on the loose.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/8/86/The_Silence_of_the_Lambs_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 260,
+  "title": "Star Wars",
+  "year": 1977,
+  "genres": [
+   "Aventura",
+   "Ação",
+   "Ficção Científica"
+  ],
+  "duration": 121,
+  "maturity": null,
+  "popularity": 42.15,
+  "synopsis": "Princess Leia is captured and held hostage by the evil Imperial forces in their effort to take over the galactic Empire. Venturesome Luke Skywalker and dashing captain Han Solo team together with the loveable robot duo R2-D2 and C-3PO to rescue the beautiful princess and restore peace and justice in the Empire.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/8/87/StarWarsMoviePoster1977.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 480,
+  "title": "Jurassic Park",
+  "year": 1993,
+  "genres": [
+   "Aventura",
+   "Ficção Científica"
+  ],
+  "duration": 127,
+  "maturity": null,
+  "popularity": 8.86,
+  "synopsis": "A wealthy entrepreneur secretly creates a theme park featuring living dinosaurs drawn from prehistoric DNA. Before opening day, he invites a team of experts and his two eager grandchildren to experience the park and help calm anxious investors. However, the park is anything but amusing as the security systems go off-line and the dinosaurs escape.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/e/e7/Jurassic_Park_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 2571,
+  "title": "The Matrix",
+  "year": 1999,
+  "genres": [
+   "Ação",
+   "Ficção Científica"
+  ],
+  "duration": 136,
+  "maturity": null,
+  "popularity": 33.37,
+  "synopsis": "Set in the 22nd century, The Matrix tells the story of a computer hacker who joins a group of underground insurgents fighting the vast and powerful computers who now rule the earth.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/d/db/The_Matrix.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1,
+  "title": "Toy Story",
+  "year": 1995,
+  "genres": [
+   "Animação",
+   "Comédia",
+   "Família"
+  ],
+  "duration": 81,
+  "maturity": null,
+  "popularity": 21.95,
+  "synopsis": "Led by Woody, Andy's toys live happily in his room until Andy's birthday brings Buzz Lightyear onto the scene. Afraid of losing his place in Andy's heart, Woody plots against Buzz. But when circumstances separate Buzz and Woody from their owner, the duo eventually learns to put aside their differences.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/1/13/Toy_Story.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 527,
+  "title": "Schindler's List",
+  "year": 1993,
+  "genres": [
+   "Drama",
+   "História",
+   "Guerra"
+  ],
+  "duration": 195,
+  "maturity": null,
+  "popularity": 41.73,
+  "synopsis": "The true story of how businessman Oskar Schindler saved over a thousand Jewish lives from the Nazis while they worked as slaves in his factory during World War II.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/3/38/Schindler%27s_List_movie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 589,
+  "title": "Terminator 2: Judgment Day",
+  "year": 1991,
+  "genres": [
+   "Ação",
+   "Suspense",
+   "Ficção Científica"
+  ],
+  "duration": 137,
+  "maturity": null,
+  "popularity": 22.66,
+  "synopsis": "Nearly 10 years have passed since Sarah Connor was targeted for termination by a cyborg from the future. Now her son, John, the future leader of the resistance, is the target for a newer, more deadly terminator. Once again, the resistance has managed to send a protector back to attempt to save John and his mother Sarah.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/5/5e/Terminator_2-Judgment_Day.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1196,
+  "title": "The Empire Strikes Back",
+  "year": 1980,
+  "genres": [
+   "Aventura",
+   "Ação",
+   "Ficção Científica"
+  ],
+  "duration": 124,
+  "maturity": null,
+  "popularity": 19.47,
+  "synopsis": "The epic saga continues as Luke Skywalker, in hopes of defeating the evil Galactic Empire, learns the ways of the Jedi from aging master Yoda. But Darth Vader is more determined than ever to capture Luke. Meanwhile, rebel leader Princess Leia, cocky Han Solo, Chewbacca, and droids C-3PO and R2-D2 are thrown into various stages of capture, betrayal and despair.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/3/3f/The_Empire_Strikes_Back_%281980_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 110,
+  "title": "Braveheart",
+  "year": 1995,
+  "genres": [
+   "Ação",
+   "Drama",
+   "História",
+   "Guerra"
+  ],
+  "duration": 177,
+  "maturity": null,
+  "popularity": 20.76,
+  "synopsis": "Enraged at the slaughter of Murron, his new bride and childhood love, Scottish warrior William Wallace slays a platoon of the local English lord's soldiers. This leads the village to revolt and, eventually, the entire country to rise up against English rule.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/e/e1/Braveheart_film_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1270,
+  "title": "Back to the Future",
+  "year": 1985,
+  "genres": [
+   "Aventura",
+   "Comédia",
+   "Ficção Científica",
+   "Família"
+  ],
+  "duration": 116,
+  "maturity": null,
+  "popularity": 25.78,
+  "synopsis": "Eighties teenager Marty McFly is accidentally sent back in time to 1955, inadvertently disrupting his parents' first meeting and attracting his mother's romantic interest. Marty must repair the damage to history by rekindling his parents' romance and - with the help of his eccentric inventor friend Doc Brown - return to 1985.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/d/d2/Back_to_the_Future.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 608,
+  "title": "Fargo",
+  "year": 1996,
+  "genres": [
+   "Crime",
+   "Drama",
+   "Suspense"
+  ],
+  "duration": 98,
+  "maturity": null,
+  "popularity": 12.61,
+  "synopsis": "Jerry, a small-town Minnesota car salesman is bursting at the seams with debt... but he's got a plan. He's going to hire two thugs to kidnap his wife in a scheme to collect a hefty ransom from his wealthy father-in-law. It's going to be a snap and nobody's going to get hurt... until people start dying. Enter Police Chief Marge, a coffee-drinking, parka-wearing - and extremely pregnant - investigator who'll stop at nothing to get her man. And if you think her small-time investigative skills will give the crooks a run for their ransom... you betcha!",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/3/33/Fargo_%281996_movie_poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 2858,
+  "title": "American Beauty",
+  "year": 1999,
+  "genres": [
+   "Drama"
+  ],
+  "duration": 122,
+  "maturity": null,
+  "popularity": 20.73,
+  "synopsis": "Lester Burnham, a depressed suburban father in a mid-life crisis, decides to turn his hectic life around after developing an infatuation with his daughter's attractive friend.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/9/9a/American_Beauty_1999_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1198,
+  "title": "Raiders of the Lost Ark",
+  "year": 1981,
+  "genres": [
+   "Aventura",
+   "Ação"
+  ],
+  "duration": 115,
+  "maturity": null,
+  "popularity": 19.9,
+  "synopsis": "When Dr. Indiana Jones – the tweed-suited professor who just happens to be a celebrated archaeologist – is hired by the government to locate the legendary Ark of the Covenant, he finds himself up against the entire Nazi regime.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/4/4c/Raiders_of_the_Lost_Ark.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 780,
+  "title": "Independence Day",
+  "year": 1996,
+  "genres": [
+   "Ação",
+   "Aventura",
+   "Ficção Científica"
+  ],
+  "duration": 145,
+  "maturity": null,
+  "popularity": 17.63,
+  "synopsis": "On July 2, a giant alien mothership enters orbit around Earth and deploys several dozen saucer-shaped 'destroyer' spacecraft that quickly lay waste to major cities around the planet. On July 3, the United States conducts a coordinated counterattack that fails. On July 4, a plan is devised to gain access to the interior of the alien mothership in space, in order to plant a nuclear missile.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/b/bb/Independence_day_movieposter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1210,
+  "title": "Return of the Jedi",
+  "year": 1983,
+  "genres": [
+   "Aventura",
+   "Ação",
+   "Ficção Científica"
+  ],
+  "duration": 135,
+  "maturity": null,
+  "popularity": 14.59,
+  "synopsis": "As Rebel leaders map their strategy for an all-out attack on the Emperor's newer, bigger Death Star. Han Solo remains frozen in the cavernous desert fortress of Jabba the Hutt, the most loathsome outlaw in the universe, who is also keeping Princess Leia as a slave girl. Now a master of the Force, Luke Skywalker rescues his friends, but he cannot become a true Jedi Knight until he wages his own crucial battle against Darth Vader, who has sworn to win Luke over to the dark side of the Force.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/b/b2/ReturnOfTheJediPoster1983.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 588,
+  "title": "Aladdin",
+  "year": 1992,
+  "genres": [
+   "Animação",
+   "Família",
+   "Comédia",
+   "Aventura",
+   "Fantasia",
+   "Romance"
+  ],
+  "duration": 90,
+  "maturity": null,
+  "popularity": 16.36,
+  "synopsis": "Princess Jasmine grows tired of being forced to remain in the palace and she sneaks out into the marketplace  in disguise where she meets street-urchin Aladdin and the two fall in love, although she may only marry a prince. After being thrown in jail, Aladdin and becomes embroiled in a plot to find a mysterious lamp with which the evil Jafar hopes to rule the land.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/b/bd/Aladdin_%281992_Disney_film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 457,
+  "title": "The Fugitive",
+  "year": 1993,
+  "genres": [
+   "Aventura",
+   "Ação",
+   "Suspense",
+   "Crime",
+   "Mistério"
+  ],
+  "duration": 130,
+  "maturity": null,
+  "popularity": 10.09,
+  "synopsis": "Wrongfully accused of murdering his wife, Richard Kimble escapes from the law in an attempt to find her killer and clear his name. Pursuing him is a team of U.S. marshals led by Deputy Samuel Gerard, a determined detective who will not rest until Richard is captured. As Richard leads the team through a series of intricate chases, he discovers the secrets behind his wife's death and struggles to expose the killer before it is too late.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/c/c7/The_Fugitive_movie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 590,
+  "title": "Dances with Wolves",
+  "year": 1990,
+  "genres": [
+   "Aventura",
+   "Drama",
+   "Faroeste"
+  ],
+  "duration": 181,
+  "maturity": null,
+  "popularity": 11.65,
+  "synopsis": "Wounded Civil War soldier, John Dunbar tries to commit suicide – and becomes a hero instead. As a reward, he's assigned to his dream post, a remote junction on the Western frontier, and soon makes unlikely friends with the local Sioux tribe.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/8/82/Dances_with_Wolves_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 2959,
+  "title": "Fight Club",
+  "year": 1999,
+  "genres": [
+   "Drama"
+  ],
+  "duration": 139,
+  "maturity": null,
+  "popularity": 63.87,
+  "synopsis": "A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches on, with underground \"fight clubs\" forming in every town, until an eccentric gets in the way and ignites an out-of-control spiral toward oblivion.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/f/fc/Fight_Club_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 47,
+  "title": "Se7en",
+  "year": 1995,
+  "genres": [
+   "Crime",
+   "Mistério",
+   "Suspense"
+  ],
+  "duration": 127,
+  "maturity": null,
+  "popularity": 18.46,
+  "synopsis": "Two homicide detectives are on a desperate hunt for a serial killer whose crimes are based on the \"seven deadly sins\" in this dark and haunting film that takes viewers from the tortured remains of one victim to the next. The seasoned Det. Sommerset researches each sin in an effort to get inside the killer's mind, while his novice partner, Mills, scoffs at his efforts to unravel the case.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/6/68/Seven_%28movie%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 50,
+  "title": "The Usual Suspects",
+  "year": 1995,
+  "genres": [
+   "Drama",
+   "Crime",
+   "Suspense"
+  ],
+  "duration": 106,
+  "maturity": null,
+  "popularity": 16.3,
+  "synopsis": "Held in an L.A. interrogation room, Verbal Kint attempts to convince the feds that a mythic crime lord, Keyser Soze, not only exists, but was also responsible for drawing him and his four partners into a multi-million dollar heist that ended with an explosion in San Pedro harbor – leaving few survivors. Verbal lures his interrogators with an incredible story of the crime lord's almost supernatural prowess.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/9/9c/Usual_suspects_ver1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 150,
+  "title": "Apollo 13",
+  "year": 1995,
+  "genres": [
+   "Drama"
+  ],
+  "duration": 140,
+  "maturity": null,
+  "popularity": 18.76,
+  "synopsis": "The true story of technical troubles that scuttle the Apollo 13 lunar mission in 1971, risking the lives of astronaut Jim Lovell and his crew, with the failed journey turning into a thrilling saga of heroism. Drifting more than 200,000 miles from Earth, the astronauts work furiously with the ground crew to avert tragedy.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/9/9e/Apollo_thirteen_movie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 364,
+  "title": "The Lion King",
+  "year": 1994,
+  "genres": [
+   "Família",
+   "Animação",
+   "Drama"
+  ],
+  "duration": 89,
+  "maturity": null,
+  "popularity": 21.61,
+  "synopsis": "A young lion cub named Simba can't wait to be king. But his uncle craves the title for himself and will stop at nothing to get it.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/3/3d/The_Lion_King_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 858,
+  "title": "The Godfather",
+  "year": 1972,
+  "genres": [
+   "Drama",
+   "Crime"
+  ],
+  "duration": 175,
+  "maturity": null,
+  "popularity": 41.11,
+  "synopsis": "Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family. When organized crime family patriarch, Vito Corleone barely survives an attempt on his life, his youngest son, Michael steps in to take care of the would-be killers, launching a campaign of bloody revenge.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/1/1c/Godfather_ver1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 4993,
+  "title": "The Lord of the Rings: The Fellowship of the Ring",
+  "year": 2001,
+  "genres": [
+   "Aventura",
+   "Fantasia",
+   "Ação"
+  ],
+  "duration": 178,
+  "maturity": null,
+  "popularity": 32.07,
+  "synopsis": "Young hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator. Along the way, a fellowship is formed to protect the ringbearer and make sure that the ring arrives at its final destination: Mt. Doom, the only place where it can be destroyed.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/f/fb/Lord_Rings_Fellowship_Ring.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 380,
+  "title": "True Lies",
+  "year": 1994,
+  "genres": [
+   "Ação",
+   "Suspense"
+  ],
+  "duration": 141,
+  "maturity": null,
+  "popularity": 11.4,
+  "synopsis": "Harry Tasker is a secret agent for the United States Government. For years, he has kept his job from his wife, but is forced to reveal his identity and try to stop nuclear terrorists when he and his wife are kidnapped by them.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/8/81/True_Lies_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 592,
+  "title": "Batman",
+  "year": 1989,
+  "genres": [
+   "Fantasia",
+   "Ação"
+  ],
+  "duration": 126,
+  "maturity": null,
+  "popularity": 19.11,
+  "synopsis": "The Dark Knight of Gotham City begins his war on crime with his first major enemy being the clownishly homicidal Joker, who has seized control of Gotham's underworld.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/5/5a/Batman_%281989%29_theatrical_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 32,
+  "title": "Twelve Monkeys",
+  "year": 1995,
+  "genres": [
+   "Ficção Científica",
+   "Suspense",
+   "Mistério"
+  ],
+  "duration": 129,
+  "maturity": null,
+  "popularity": 12.3,
+  "synopsis": "In the year 2035, convict James Cole reluctantly volunteers to be sent back in time to discover the origin of a deadly virus that wiped out nearly all of the earth's population and forced the survivors into underground communities. But when Cole is mistakenly sent to 1990 instead of 1996, he's arrested and locked up in a mental hospital. There he meets psychiatrist Dr. Kathryn Railly, and patient Jeffrey Goines, the son of a famous virus expert, who may hold the key to the mysterious rogue group, the Army of the 12 Monkeys, thought to be responsible for unleashing the killer disease.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/c/cf/Twelve_monkeysmp.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 2762,
+  "title": "The Sixth Sense",
+  "year": 1999,
+  "genres": [
+   "Mistério",
+   "Suspense",
+   "Drama"
+  ],
+  "duration": 107,
+  "maturity": null,
+  "popularity": 18.45,
+  "synopsis": "A psychological thriller about an eight year old boy named Cole Sear who believes he can see into the world of the dead. A child psychologist named Malcolm Crowe comes to Cole to help him deal with his problem, learning that he really can see ghosts of dead people.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/a/a4/The_Sixth_Sense_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 2028,
+  "title": "Saving Private Ryan",
+  "year": 1998,
+  "genres": [
+   "Drama",
+   "História",
+   "Guerra"
+  ],
+  "duration": 169,
+  "maturity": null,
+  "popularity": 21.76,
+  "synopsis": "As U.S. troops storm the beaches of Normandy, three brothers lie dead on the battlefield, with a fourth trapped behind enemy lines. Ranger captain John Miller and seven men are tasked with penetrating German-held territory and bringing the boy home.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/a/ac/Saving_Private_Ryan_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1580,
+  "title": "Men in Black",
+  "year": 1997,
+  "genres": [
+   "Ação",
+   "Aventura",
+   "Comédia",
+   "Ficção Científica"
+  ],
+  "duration": 98,
+  "maturity": null,
+  "popularity": 15.78,
+  "synopsis": "Men in Black follows the exploits of agents Kay and Jay, members of a top-secret organization established to monitor and police alien activity on Earth. The two Men in Black find themselves in the middle of the deadly plot by an intergalactic terrorist who has arrived on Earth to assassinate two ambassadors from opposing galaxies. In order to prevent worlds from colliding, the MiB must track down the terrorist and prevent the destruction of Earth. It's just another typical day for the Men in Black.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/f/fb/Men_in_Black_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 5952,
+  "title": "The Lord of the Rings: The Two Towers",
+  "year": 2002,
+  "genres": [
+   "Aventura",
+   "Fantasia",
+   "Ação"
+  ],
+  "duration": 179,
+  "maturity": null,
+  "popularity": 29.42,
+  "synopsis": "Frodo and Sam are trekking to Mordor to destroy the One Ring of Power while Gimli, Legolas and Aragorn search for the orc-captured Merry and Pippin. All along, nefarious wizard Saruman awaits the Fellowship members at the Orthanc Tower in Isengard.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/a/a1/Lord_Rings_Two_Towers.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 377,
+  "title": "Speed",
+  "year": 1994,
+  "genres": [
+   "Ação",
+   "Aventura",
+   "Crime"
+  ],
+  "duration": 116,
+  "maturity": null,
+  "popularity": 10.86,
+  "synopsis": "Los Angeles SWAT cop Jack Traven is up against bomb expert Howard Payne, who's after major ransom money. First it's a rigged elevator in a very tall building. Then it's a rigged bus--if it slows, it will blow, bad enough any day, but a nightmare in LA traffic. And that's still not the end.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/4/45/Speed_movie_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 595,
+  "title": "Beauty and the Beast",
+  "year": 1991,
+  "genres": [
+   "Romance",
+   "Família",
+   "Animação",
+   "Fantasia",
+   "Música"
+  ],
+  "duration": 84,
+  "maturity": null,
+  "popularity": 23.43,
+  "synopsis": "Follow the adventures of Belle, a bright young woman who finds herself in the castle of a prince who's been turned into a mysterious beast. With the help of the castle's enchanted staff, Belle soon learns the most important lesson of all -- that true beauty comes from within.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/5/5e/Beauty_and_the_Beast_%281991_film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 7153,
+  "title": "The Lord of the Rings: The Return of the King",
+  "year": 2003,
+  "genres": [
+   "Aventura",
+   "Fantasia",
+   "Ação"
+  ],
+  "duration": 201,
+  "maturity": null,
+  "popularity": 29.32,
+  "synopsis": "Aragorn is revealed as the heir to the ancient kings as he, Gandalf and the other members of the broken fellowship struggle to save Gondor from Sauron's forces. Meanwhile, Frodo and Sam bring the ring closer to the heart of Mordor, the dark lord's realm.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/4/48/Lord_Rings_Return_King.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 344,
+  "title": "Ace Ventura: Pet Detective",
+  "year": 1994,
+  "genres": [
+   "Comédia",
+   "Mistério"
+  ],
+  "duration": 86,
+  "maturity": null,
+  "popularity": 11.25,
+  "synopsis": "He's Ace Ventura: Pet Detective. Jim Carrey is on the case to find the Miami Dolphins' missing mascot and quarterback Dan Marino. He goes eyeball to eyeball with a man-eating shark, stakes out the Miami Dolphins and woos and wows the ladies. Whether he's undercover, under fire or underwater, he always gets his man . . . or beast!",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/8/84/Ace_ventura_pet_detective.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 4306,
+  "title": "Shrek",
+  "year": 2001,
+  "genres": [
+   "Aventura",
+   "Animação",
+   "Comédia",
+   "Família",
+   "Fantasia"
+  ],
+  "duration": 90,
+  "maturity": null,
+  "popularity": 17.99,
+  "synopsis": "It ain't easy bein' green -- especially if you're a likable (albeit smelly) ogre named Shrek. On a mission to retrieve a gorgeous princess from the clutches of a fire-breathing dragon, Shrek teams up with an unlikely compatriot -- a wisecracking donkey.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/7/7b/Shrek_%282001_animated_feature_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 648,
+  "title": "Mission: Impossible",
+  "year": 1996,
+  "genres": [
+   "Aventura",
+   "Ação",
+   "Suspense"
+  ],
+  "duration": 110,
+  "maturity": null,
+  "popularity": 15.79,
+  "synopsis": "When Ethan Hunt, the leader of a crack espionage team whose perilous operation has gone awry with no explanation, discovers that a mole has penetrated the CIA, he's surprised to learn that he's the No. 1 suspect. To clear his name, Hunt now must ferret out the real double agent and, in the process, even the score.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/e/e1/MissionImpossiblePoster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1265,
+  "title": "Groundhog Day",
+  "year": 1993,
+  "genres": [
+   "Romance",
+   "Fantasia",
+   "Drama",
+   "Comédia"
+  ],
+  "duration": 101,
+  "maturity": null,
+  "popularity": 12.99,
+  "synopsis": "A narcissistic TV weatherman, along with his attractive-but-distant producer and mawkish cameraman, is sent to report on Groundhog Day in the small town of Punxsutawney, where he finds himself repeating the same day over and over.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/b/b1/Groundhog_Day_%28movie_poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1721,
+  "title": "Titanic",
+  "year": 1997,
+  "genres": [
+   "Drama",
+   "Romance",
+   "Suspense"
+  ],
+  "duration": 194,
+  "maturity": null,
+  "popularity": 26.89,
+  "synopsis": "84 years later, a 101-year-old woman named Rose DeWitt Bukater tells the story to her granddaughter Lizzy Calvert, Brock Lovett, Lewis Bodine, Bobby Buell and Anatoly Mikailavich on the Keldysh about her life set in April 10th 1912, on a ship called Titanic when young Rose boards the departing ship with the upper-class passengers and her mother, Ruth DeWitt Bukater, and her fiancé, Caledon Hockley. Meanwhile, a drifter and artist named Jack Dawson and his best friend Fabrizio De Rossi win third-class tickets to the ship in a game. And she explains the whole story from departure until the death of Titanic on its first and last voyage April 15th, 1912 at 2:20 in the morning.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/1/18/Titanic_%281997_film%29_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1197,
+  "title": "The Princess Bride",
+  "year": 1987,
+  "genres": [
+   "Aventura",
+   "Família",
+   "Fantasia",
+   "Comédia",
+   "Romance"
+  ],
+  "duration": 98,
+  "maturity": null,
+  "popularity": 15.15,
+  "synopsis": "In this enchantingly cracked fairy tale, the beautiful Princess Buttercup and the dashing Westley must overcome staggering odds to find happiness amid six-fingered swordsmen, murderous princes, Sicilians and rodents of unusual size. But even death can't stop these true lovebirds from triumphing.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/d/db/Princess_bride.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 3578,
+  "title": "Gladiator",
+  "year": 2000,
+  "genres": [
+   "Ação",
+   "Drama",
+   "Aventura"
+  ],
+  "duration": 155,
+  "maturity": null,
+  "popularity": 23.19,
+  "synopsis": "In the year 180, the death of emperor Marcus Aurelius throws the Roman Empire into chaos. Maximus is one of the Roman army's most capable and trusted generals and a key advisor to the emperor. As Marcus' devious son Commodus ascends to the throne, Maximus is set to be executed. He escapes, but is captured by slave traders. Renamed Spaniard and forced to become a gladiator, Maximus must battle to the death with other men for the amusement of paying audiences. His battle skills serve him well, and he becomes one of the most famous and admired men to fight in the Colosseum. Determined to avenge himself against the man who took away his freedom and laid waste to his family, Maximus believes that he can use his fame and skill in the ring to avenge the loss of his family and former glory. As the gladiator begins to challenge his rule, Commodus decides to put his own fighting mettle to the test by squaring off with Maximus in a battle to the death.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/f/fb/Gladiator_%282000_film_poster%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1097,
+  "title": "E.T. the Extra-Terrestrial",
+  "year": 1982,
+  "genres": [
+   "Ficção Científica",
+   "Aventura",
+   "Família",
+   "Fantasia"
+  ],
+  "duration": 115,
+  "maturity": null,
+  "popularity": 19.36,
+  "synopsis": "After a gentle alien becomes stranded on Earth, the being is discovered and befriended by a young boy named Elliott. Bringing the extraterrestrial into his suburban California house, Elliott introduces E.T., as the alien is dubbed, to his brother and his little sister, Gertie, and the children decide to keep its existence a secret. Soon, however, E.T. falls ill, resulting in government intervention and a dire situation for both Elliott and the alien.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/6/66/E_t_the_extra_terrestrial_ver3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1240,
+  "title": "The Terminator",
+  "year": 1984,
+  "genres": [
+   "Ação",
+   "Suspense",
+   "Ficção Científica"
+  ],
+  "duration": 108,
+  "maturity": null,
+  "popularity": 19.29,
+  "synopsis": "In the post-apocalyptic future, reigning tyrannical supercomputers teleport a cyborg assassin known as the \"Terminator\" back to 1984 to kill Sarah Connor, whose unborn son is destined to lead insurgents against 21st century mechanical hegemony. Meanwhile, the human-resistance movement dispatches a lone warrior to safeguard Sarah. Can he stop the virtually indestructible killing machine?",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/6/6d/The_Terminator.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 231,
+  "title": "Dumb and Dumber",
+  "year": 1994,
+  "genres": [
+   "Comédia"
+  ],
+  "duration": 107,
+  "maturity": null,
+  "popularity": 9.84,
+  "synopsis": "Lloyd and Harry are two men whose stupidity is really indescribable. When Mary, a beautiful woman, loses an important suitcase with money before she leaves for Aspen, the two friends (who have found the suitcase) decide to return it to her. After some \"adventures\" they finally get to Aspen where, using the lost money they live it up and fight for Mary's heart.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/6/64/Dumbanddumber.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 367,
+  "title": "The Mask",
+  "year": 1994,
+  "genres": [
+   "Romance",
+   "Comédia",
+   "Crime",
+   "Fantasia"
+  ],
+  "duration": 101,
+  "maturity": null,
+  "popularity": 14.13,
+  "synopsis": "When timid bank clerk Stanley Ipkiss discovers a magical mask containing the spirit of the Norse god Loki, his entire life changes. While wearing the mask, Ipkiss becomes a supernatural playboy exuding charm and confidence which allows him to catch the eye of local nightclub singer Tina Carlyle. Unfortunately, under the mask's influence, Ipkiss also robs a bank, which angers junior crime lord Dorian Tyrell, whose goons get blamed for the heist.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/4/4b/The_Mask_%28film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1704,
+  "title": "Good Will Hunting",
+  "year": 1997,
+  "genres": [
+   "Drama"
+  ],
+  "duration": 126,
+  "maturity": null,
+  "popularity": 15.06,
+  "synopsis": "Will Hunting has a genius-level IQ but chooses to work as a janitor at MIT. When he solves a difficult graduate-level math problem, his talents are discovered by Professor Gerald Lambeau, who decides to help the misguided youth reach his potential. When Will is arrested for attacking a police officer, Professor Lambeau makes a deal to get leniency for him if he will get treatment from therapist Sean Maguire.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/5/52/Good_Will_Hunting.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 500,
+  "title": "Mrs. Doubtfire",
+  "year": 1993,
+  "genres": [
+   "Comédia",
+   "Drama",
+   "Família"
+  ],
+  "duration": 125,
+  "maturity": null,
+  "popularity": 11.17,
+  "synopsis": "Loving but irresponsible dad Daniel Hillard, estranged from his exasperated spouse, is crushed by a court order allowing only weekly visits with his kids. When Daniel learns his ex needs a housekeeper, he gets the job -- disguised as an English nanny. Soon he becomes not only his children's best pal but the kind of parent he should have been from the start.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/5/5a/Mrs_Doubtfire.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1036,
+  "title": "Die Hard",
+  "year": 1988,
+  "genres": [
+   "Ação",
+   "Suspense"
+  ],
+  "duration": 131,
+  "maturity": null,
+  "popularity": 16.64,
+  "synopsis": "NYPD cop, John McClane's plan to reconcile with his estranged wife is thrown for a serious loop when minutes after he arrives at her office, the entire building is overtaken by a group of terrorists. With little help from the LAPD, wisecracking McClane sets out to single-handedly rescue the hostages and bring the bad guys down.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/c/ca/Die_Hard_%281988_film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 736,
+  "title": "Twister",
+  "year": 1996,
+  "genres": [
+   "Ação",
+   "Aventura",
+   "Drama"
+  ],
+  "duration": 113,
+  "maturity": null,
+  "popularity": 8.74,
+  "synopsis": "TV weatherman Bill Harding is trying to get his tornado-hunter wife, Jo, to sign divorce papers so he can marry his girlfriend Melissa. But Mother Nature, in the form of a series of intense storms sweeping across Oklahoma, has other plans. Soon the three have joined the team of stormchasers as they attempt to insert a revolutionary measuring device into the very heart of several extremely violent tornados.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/a/a5/Twistermovieposter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 34,
+  "title": "Babe",
+  "year": 1995,
+  "genres": [
+   "Fantasia",
+   "Drama",
+   "Comédia",
+   "Família"
+  ],
+  "duration": 89,
+  "maturity": null,
+  "popularity": 14.4,
+  "synopsis": "Babe is a little pig who doesn't quite know his place in the world. With a bunch of odd friends, like Ferdinand the duck who thinks he is a rooster and Fly the dog he calls mom, Babe realizes that he has the makings to become the greatest sheep pig of all time, and Farmer Hogget knows it. With the help of the sheep dogs Babe learns that a pig can be anything that he wants to be.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/6/6f/Babe_ver1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1073,
+  "title": "Willy Wonka & the Chocolate Factory",
+  "year": 1971,
+  "genres": [
+   "Família",
+   "Fantasia"
+  ],
+  "duration": 100,
+  "maturity": null,
+  "popularity": 12.42,
+  "synopsis": "Eccentric candy man Willy Wonka prompts a worldwide frenzy when he announces that golden tickets hidden inside five of his delicious candy bars will admit their lucky holders into his top-secret confectionary. But does Wonka have an agenda hidden amid a world of Oompa Loompas and chocolate rivers?",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/7/7f/WillyWonkaMoviePoster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 2716,
+  "title": "Ghostbusters",
+  "year": 1984,
+  "genres": [
+   "Comédia",
+   "Fantasia"
+  ],
+  "duration": 107,
+  "maturity": null,
+  "popularity": 22.09,
+  "synopsis": "After losing their academic posts at a prestigious university, a team of parapsychologists goes into business as proton-pack-toting \"ghostbusters\" who exterminate ghouls, hobgoblins and supernatural pests of all stripes. An ad campaign pays off when a knockout cellist hires the squad to purge her swanky digs of demons that appear to be living in her refrigerator.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/2/2f/Ghostbusters_%281984%29_theatrical_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1291,
+  "title": "Indiana Jones and the Last Crusade",
+  "year": 1989,
+  "genres": [
+   "Aventura",
+   "Ação"
+  ],
+  "duration": 127,
+  "maturity": null,
+  "popularity": 14.79,
+  "synopsis": "When Dr. Henry Jones Sr. suddenly goes missing while pursuing the Holy Grail, eminent archaeologist Indiana must team up with Marcus Brody, Sallah and Elsa Schneider to follow in his father's footsteps and stop the Nazis from recovering the power of eternal life.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/8/8c/Indiana_Jones_and_the_Last_Crusade.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 597,
+  "title": "Pretty Woman",
+  "year": 1990,
+  "genres": [
+   "Romance",
+   "Comédia"
+  ],
+  "duration": 119,
+  "maturity": null,
+  "popularity": 13.35,
+  "synopsis": "When millionaire wheeler-dealer Edward Lewis enters a business contract with Hollywood hooker Vivian Ward, he loses his heart in the bargain in this charming romantic comedy. After Edward hires Vivian as his date for a week and gives her a Cinderella makeover, she returns the favor by mellowing the hardnosed tycoon's outlook. Can the poor prostitute and the rich capitalist live happily ever after?",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/b/b6/Pretty_woman_movie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 541,
+  "title": "Blade Runner",
+  "year": 1982,
+  "genres": [
+   "Ficção Científica",
+   "Drama",
+   "Suspense"
+  ],
+  "duration": 117,
+  "maturity": null,
+  "popularity": 96.27,
+  "synopsis": "In the smog-choked dystopian Los Angeles of 2019, blade runner Rick Deckard is called out of retirement to terminate a quartet of replicants who have escaped to Earth seeking their creator for a way to extend their short life spans.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/9/9f/Blade_Runner_%281982_poster%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1136,
+  "title": "Monty Python and the Holy Grail",
+  "year": 1975,
+  "genres": [
+   "Aventura",
+   "Comédia",
+   "Fantasia"
+  ],
+  "duration": 91,
+  "maturity": null,
+  "popularity": 10.43,
+  "synopsis": "King Arthur, accompanied by his squire, recruits his Knights of the Round Table, including Sir Bedevere the Wise, Sir Lancelot the Brave, Sir Robin the Not-Quite-So-Brave-As-Sir-Lancelot and Sir Galahad the Pure. On the way, Arthur battles the Black Knight who, despite having had all his limbs chopped off, insists he can still fight. They reach Camelot, but Arthur decides not  to enter, as \"it is a silly place\".",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/0/08/Monty-Python-1975-poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 316,
+  "title": "Stargate",
+  "year": 1994,
+  "genres": [
+   "Ação",
+   "Aventura",
+   "Ficção Científica"
+  ],
+  "duration": 121,
+  "maturity": null,
+  "popularity": 13.33,
+  "synopsis": "An interstellar teleportation device, found in Egypt, leads to a planet with humans resembling ancient Egyptians who worship the god Ra.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/e/e0/Stargateposter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1193,
+  "title": "One Flew Over the Cuckoo's Nest",
+  "year": 1975,
+  "genres": [
+   "Drama"
+  ],
+  "duration": 133,
+  "maturity": null,
+  "popularity": 35.53,
+  "synopsis": "While serving time for insanity at a state mental hospital, implacable rabble-rouser, Randle Patrick McMurphy inspires his fellow patients to rebel against the authoritarian rule of head nurse, Mildred Ratched.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/2/26/One_Flew_Over_the_Cuckoo%27s_Nest_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 165,
+  "title": "Die Hard: With a Vengeance",
+  "year": 1995,
+  "genres": [
+   "Ação",
+   "Suspense"
+  ],
+  "duration": 128,
+  "maturity": null,
+  "popularity": 15.14,
+  "synopsis": "New York detective John McClane is back and kicking bad-guy butt in the third installment of this action-packed series, which finds him teaming with civilian Zeus Carver to prevent the loss of innocent lives. McClane thought he'd seen it all, until a genius named Simon engages McClane, his new \"partner\" -- and his beloved city -- in a deadly game that demands their concentration.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/4/4c/Die_Hard_With_A_Vengance.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 6539,
+  "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+  "year": 2003,
+  "genres": [
+   "Aventura",
+   "Fantasia",
+   "Ação"
+  ],
+  "duration": 143,
+  "maturity": null,
+  "popularity": 47.33,
+  "synopsis": "Jack Sparrow, a freewheeling 17th-century pirate who roams the Caribbean Sea, butts heads with a rival pirate bent on pillaging the village of Port Royal. When the governor's daughter is kidnapped, Sparrow decides to help the girl's love save her. But their seafaring mission is hardly simple.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/8/89/Pirates_of_the_Caribbean_-_The_Curse_of_the_Black_Pearl.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 2628,
+  "title": "Star Wars: Episode I - The Phantom Menace",
+  "year": 1999,
+  "genres": [
+   "Aventura",
+   "Ação",
+   "Ficção Científica"
+  ],
+  "duration": 136,
+  "maturity": null,
+  "popularity": 15.65,
+  "synopsis": "Anakin Skywalker, a young slave strong with the Force, is discovered on Tatooine. Meanwhile, the evil Sith have returned, enacting their plot for revenge against the Jedi.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/4/40/Star_Wars_Phantom_Menace_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1682,
+  "title": "The Truman Show",
+  "year": 1998,
+  "genres": [
+   "Comédia",
+   "Drama"
+  ],
+  "duration": 103,
+  "maturity": null,
+  "popularity": 13.16,
+  "synopsis": "Truman Burbank is the star of \"The Truman Show\", a 24-hour-a-day \"reality\" TV show that broadcasts every aspect of his life -- live and in color -- without his knowledge. His entire life has been an unending soap opera for consumption by the rest of the world. And everyone he knows -- including his wife and his best friend -- is really an actor, paid to be part of his life.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/c/cd/Trumanshow.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1221,
+  "title": "The Godfather: Part II",
+  "year": 1974,
+  "genres": [
+   "Drama",
+   "Crime"
+  ],
+  "duration": 200,
+  "maturity": null,
+  "popularity": 36.63,
+  "synopsis": "In the continuing saga of the Corleone crime family, a young Vito Corleone grows up in Sicily and in 1910s New York. In the 1950s, Michael Corleone attempts to expand the family business into Las Vegas, Hollywood and Cuba.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/0/03/Godfather_part_ii.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 733,
+  "title": "The Rock",
+  "year": 1996,
+  "genres": [
+   "Ação",
+   "Aventura",
+   "Suspense"
+  ],
+  "duration": 136,
+  "maturity": null,
+  "popularity": 13.25,
+  "synopsis": "A group of renegade marine commandos seizes a stockpile of chemical weapons and takes over Alcatraz, with 81 tourists as hostages. Their leader demands $100 million to be paid, as restitution to families of Marines who died in covert ops – or he will launch 15 rockets carrying deadly VX gas into the San Francisco Bay area.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/8/82/The_Rock_%28movie%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 5349,
+  "title": "Spider-Man",
+  "year": 2002,
+  "genres": [
+   "Fantasia",
+   "Ação"
+  ],
+  "duration": 121,
+  "maturity": null,
+  "popularity": 29.41,
+  "synopsis": "After being bitten by a genetically altered spider, nerdy high school student Peter Parker is endowed with amazing powers.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/6/6c/Spider-Man_%282002_film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 2918,
+  "title": "Ferris Bueller's Day Off",
+  "year": 1986,
+  "genres": [
+   "Comédia"
+  ],
+  "duration": 103,
+  "maturity": null,
+  "popularity": 12.72,
+  "synopsis": "Charismatic teen Ferris Bueller plays hooky in Chicago with his girlfriend and best friend.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/9/9b/Ferris_Bueller%27s_Day_Off.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1089,
+  "title": "Reservoir Dogs",
+  "year": 1992,
+  "genres": [
+   "Crime",
+   "Suspense"
+  ],
+  "duration": 99,
+  "maturity": null,
+  "popularity": 12.22,
+  "synopsis": "A botched robbery indicates a police informant, and the pressure mounts in the aftermath at a warehouse. Crime begets violence as the survivors -- veteran Mr. White, newcomer Mr. Orange, psychopathic parolee Mr. Blonde, bickering weasel Mr. Pink and Nice Guy Eddie -- unravel.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/0/01/Reservoir_Dogs.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 293,
+  "title": "Leon: The Professional",
+  "year": 1994,
+  "genres": [
+   "Suspense",
+   "Crime",
+   "Drama"
+  ],
+  "duration": 110,
+  "maturity": null,
+  "popularity": 20.48,
+  "synopsis": "Leon, the top hit man in New York, has earned a rep as an effective \"cleaner\". But when his next-door neighbors are wiped out by a loose-cannon DEA agent, he becomes the unwilling custodian of 12-year-old Mathilda. Before long, Mathilda's thoughts turn to revenge, and she considers following in Leon's footsteps.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/0/03/Leon-poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 4226,
+  "title": "Memento",
+  "year": 2000,
+  "genres": [
+   "Mistério",
+   "Suspense"
+  ],
+  "duration": 113,
+  "maturity": null,
+  "popularity": 15.45,
+  "synopsis": "Suffering short-term memory loss after a head injury, Leonard Shelby embarks on a grim quest to find the lowlife who murdered his wife in this gritty, complex thriller that packs more knots than a hangman's noose. To carry out his plan, Shelby snaps Polaroids of people and places, jotting down contextual notes on the backs of photos to aid in his search and jog his memory. He even tattoos his own body in a desperate bid to remember.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/c/c7/Memento_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1213,
+  "title": "GoodFellas",
+  "year": 1990,
+  "genres": [
+   "Drama",
+   "Crime"
+  ],
+  "duration": 145,
+  "maturity": null,
+  "popularity": 15.42,
+  "synopsis": "The true story of Henry Hill, a half-Irish, half-Sicilian Brooklyn kid who is adopted by neighbourhood gangsters at an early age and climbs the ranks of a Mafia family under the guidance of Jimmy Conway.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/7/7b/Goodfellas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 4963,
+  "title": "Ocean's Eleven",
+  "year": 2001,
+  "genres": [
+   "Suspense",
+   "Crime"
+  ],
+  "duration": 116,
+  "maturity": null,
+  "popularity": 12.11,
+  "synopsis": "Less than 24 hours into his parole, charismatic thief Danny Ocean is already rolling out his next plan: In one night, Danny's hand-picked crew of specialists will attempt to steal more than $150 million from three Las Vegas casinos. But to score the cash, Danny risks his chances of reconciling with ex-wife, Tess.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/6/68/Ocean%27s_Eleven_2001_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 4886,
+  "title": "Monsters, Inc.",
+  "year": 2001,
+  "genres": [
+   "Animação",
+   "Comédia",
+   "Família"
+  ],
+  "duration": 92,
+  "maturity": null,
+  "popularity": 26.42,
+  "synopsis": "James Sullivan and Mike Wazowski are monsters, they earn their living scaring children and are the best in the business... even though they're more afraid of the children than they are of them. When a child accidentally enters their world, James and Mike suddenly find that kids are not to be afraid of and they uncover a conspiracy that could threaten all children across the world.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/6/63/Monsters_Inc.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 153,
+  "title": "Batman Forever",
+  "year": 1995,
+  "genres": [
+   "Ação",
+   "Crime",
+   "Fantasia"
+  ],
+  "duration": 121,
+  "maturity": null,
+  "popularity": 13.32,
+  "synopsis": "The Dark Knight of Gotham City confronts a dastardly duo: Two-Face and the Riddler. Formerly District Attorney Harvey Dent, Two-Face believes Batman caused the courtroom accident which left him disfigured on one side. And Edward Nygma, computer-genius and former employee of millionaire Bruce Wayne, is out to get the philanthropist; as The Riddler. Former circus acrobat Dick Grayson, his family killed by Two-Face, becomes Wayne's ward and Batman's new partner Robin.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/9/9d/Batman_Forever_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 586,
+  "title": "Home Alone",
+  "year": 1990,
+  "genres": [
+   "Comédia",
+   "Família"
+  ],
+  "duration": 103,
+  "maturity": null,
+  "popularity": 0.7,
+  "synopsis": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. But when a pair of bungling burglars set their sights on Kevin's house, the plucky kid stands ready to defend his territory. By planting booby traps galore, adorably mischievous Kevin stands his ground as his frantic mother attempts to race home before.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/7/76/Home_alone_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1214,
+  "title": "Alien",
+  "year": 1979,
+  "genres": [
+   "Terror",
+   "Ação",
+   "Suspense",
+   "Ficção Científica"
+  ],
+  "duration": 117,
+  "maturity": null,
+  "popularity": 23.38,
+  "synopsis": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/c/c3/Alien_movie_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 3793,
+  "title": "X-Men",
+  "year": 2000,
+  "genres": [
+   "Aventura",
+   "Ação",
+   "Ficção Científica"
+  ],
+  "duration": 104,
+  "maturity": null,
+  "popularity": 0.95,
+  "synopsis": "Two mutants, Rogue and Wolverine, come to a private academy for their kind whose resident superhero team, the X-Men, must oppose a terrorist organization with similar powers.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/8/81/X-MenfilmPoster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 587,
+  "title": "Ghost",
+  "year": 1990,
+  "genres": [
+   "Fantasia",
+   "Drama",
+   "Suspense",
+   "Mistério",
+   "Romance"
+  ],
+  "duration": 127,
+  "maturity": null,
+  "popularity": 11.95,
+  "synopsis": "Sam Wheat is a banker, Molly Jensen is an artist, and the two are madly in love. However, when Sam is murdered by his friend and corrupt business partner Carl Bruner over a shady business deal, he is left to roam the earth as a powerless spirit. When he learns of Carl's betrayal, Sam must seek the help of psychic Oda Mae Brown to set things right and protect Molly from Carl and his goons.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/4/41/Ghost_%281990_movie_poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 2997,
+  "title": "Being John Malkovich",
+  "year": 1999,
+  "genres": [
+   "Fantasia",
+   "Drama",
+   "Comédia"
+  ],
+  "duration": 112,
+  "maturity": null,
+  "popularity": 11.42,
+  "synopsis": "Spike Jonze’s debut feature film is a love story mix of comedy and fantasy. The story is about an unsuccessful puppeteer named Craig, who one day at work finds a portal into the head of actor John Malkovich. The portal soon becomes a passion for anybody who enters it’s mad and controlling world of overtaking another human body.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/5/55/Being_John_Malkovich_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 8961,
+  "title": "The Incredibles",
+  "year": 2004,
+  "genres": [
+   "Ação",
+   "Aventura",
+   "Animação",
+   "Família"
+  ],
+  "duration": 115,
+  "maturity": null,
+  "popularity": 22.22,
+  "synopsis": "Bob Parr has given up his superhero days to log in time as an insurance adjuster and raise his three children with his formerly heroic wife in suburbia. But when he receives a mysterious assignment, it's time to get back into costume.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/2/27/The_Incredibles_%282004_animated_feature_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 253,
+  "title": "Interview with the Vampire",
+  "year": 1994,
+  "genres": [
+   "Terror",
+   "Romance"
+  ],
+  "duration": 123,
+  "maturity": null,
+  "popularity": 11.97,
+  "synopsis": "A vampire relates his epic life story of love, betrayal, loneliness, and dark hunger to an over-curious reporter.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/f/fe/InterviewwithaVampireMoviePoste.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 539,
+  "title": "Sleepless in Seattle",
+  "year": 1993,
+  "genres": [
+   "Comédia",
+   "Drama",
+   "Romance"
+  ],
+  "duration": 105,
+  "maturity": null,
+  "popularity": 10.23,
+  "synopsis": "A young boy who tries to set his dad up on a date after the death of his mother. He calls into a radio station to talk about his dad’s loneliness which soon leads the dad into meeting a Journalist Annie who flies to Seattle to write a story about the boy and his dad. Yet Annie ends up with more than just a story in this popular romantic comedy.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/e/e1/Sleepless_in_seattle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1200,
+  "title": "Aliens",
+  "year": 1986,
+  "genres": [
+   "Terror",
+   "Ação",
+   "Suspense",
+   "Ficção Científica"
+  ],
+  "duration": 137,
+  "maturity": null,
+  "popularity": 21.76,
+  "synopsis": "When Ripley's lifepod is found by a salvage crew over 50 years later, she finds that terra-formers are on the very planet they found the alien species. When the company sends a family of colonists out to investigate her story, all contact is lost with the planet and colonists. They enlist Ripley and the colonial marines to return and search for answers.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/f/fb/Aliens_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 3114,
+  "title": "Toy Story 2",
+  "year": 1999,
+  "genres": [
+   "Animação",
+   "Comédia",
+   "Família"
+  ],
+  "duration": 92,
+  "maturity": null,
+  "popularity": 17.55,
+  "synopsis": "Andy heads off to Cowboy Camp, leaving his toys to their own devices. Things shift into high gear when an obsessive toy collector named Al McWhiggen, owner of Al's Toy Barn kidnaps Woody. Andy's toys mount a daring rescue mission, Buzz Lightyear meets his match and Woody has to decide where he and his heart truly belong.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/c/c0/Toy_Story_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1617,
+  "title": "L.A. Confidential",
+  "year": 1997,
+  "genres": [
+   "Crime",
+   "Drama",
+   "Mistério",
+   "Suspense"
+  ],
+  "duration": 138,
+  "maturity": null,
+  "popularity": 10.99,
+  "synopsis": "Three detectives in the corrupt and brutal L.A. police force of the 1950s use differing methods to uncover a conspiracy behind the shotgun slayings of the patrons at an all-night diner.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/d/d8/La_confidential.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 4973,
+  "title": "Amélie",
+  "year": 2001,
+  "genres": [
+   "Comédia",
+   "Romance"
+  ],
+  "duration": 122,
+  "maturity": null,
+  "popularity": 12.88,
+  "synopsis": "At a tiny Parisian café, the adorable yet painfully shy Amélie (Audrey Tautou) accidentally discovers a gift for helping others. Soon Amelie is spending her days as a matchmaker, guardian angel, and all-around do-gooder. But when she bumps into a handsome stranger, will she find the courage to become the star of her very own love story?",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/5/53/Amelie_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 778,
+  "title": "Trainspotting",
+  "year": 1996,
+  "genres": [
+   "Drama",
+   "Crime"
+  ],
+  "duration": 93,
+  "maturity": null,
+  "popularity": 19.35,
+  "synopsis": "Renton, deeply immersed in the Edinburgh drug scene, tries to clean up and get out, despite the allure of the drugs and influence of friends.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/7/71/Trainspotting_ver2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1923,
+  "title": "There's Something About Mary",
+  "year": 1998,
+  "genres": [
+   "Romance",
+   "Comédia"
+  ],
+  "duration": 119,
+  "maturity": null,
+  "popularity": 11.69,
+  "synopsis": "Having never fully recovered from a prom date that became a total disaster, a man finally gets a chance to reunite with his old prom date, only to run up against other suitors including the sleazy detective he hired to find her.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/d/df/There%27s_Something_About_Mary_POSTER.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 924,
+  "title": "2001: A Space Odyssey",
+  "year": 1968,
+  "genres": [
+   "Ficção Científica",
+   "Mistério",
+   "Aventura"
+  ],
+  "duration": 149,
+  "maturity": null,
+  "popularity": 22.49,
+  "synopsis": "Humanity finds a mysterious object buried beneath the lunar surface and sets off to find its origins with the help of HAL 9000, the world's most advanced super computer.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/1/11/2001_A_Space_Odyssey_%281968%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 10,
+  "title": "GoldenEye",
+  "year": 1995,
+  "genres": [
+   "Aventura",
+   "Ação",
+   "Suspense"
+  ],
+  "duration": 130,
+  "maturity": null,
+  "popularity": 14.69,
+  "synopsis": "James Bond must unmask the mysterious head of the Janus Syndicate and prevent the leader from utilizing the GoldenEye weapons system to inflict devastating revenge on Britain.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/2/24/GoldenEye_-_UK_cinema_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 357,
+  "title": "Four Weddings and a Funeral",
+  "year": 1994,
+  "genres": [
+   "Comédia",
+   "Drama",
+   "Romance"
+  ],
+  "duration": 117,
+  "maturity": null,
+  "popularity": 8.99,
+  "synopsis": "Four Weddings And A Funeral is a British comedy about a British Man named Charles and an American Woman named Carrie who go through numerous weddings before they determine if they are right for one another.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/3/35/Four_weddings_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 6377,
+  "title": "Finding Nemo",
+  "year": 2003,
+  "genres": [
+   "Animação",
+   "Família"
+  ],
+  "duration": 100,
+  "maturity": null,
+  "popularity": 25.5,
+  "synopsis": "Nemo, an adventurous young clownfish, is unexpectedly taken from his Great Barrier Reef home to a dentist's office aquarium. It's up to his worrisome father Marlin and a friendly but forgetful fish Dory to bring Nemo home -- meeting vegetarian sharks, surfer dude turtles, hypnotic jellyfish, hungry seagulls, and more along the way.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/2/29/Finding_Nemo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 58559,
+  "title": "The Dark Knight",
+  "year": 2008,
+  "genres": [
+   "Drama",
+   "Ação",
+   "Crime",
+   "Suspense"
+  ],
+  "duration": 152,
+  "maturity": null,
+  "popularity": 123.17,
+  "synopsis": "Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague the streets. The partnership proves to be effective, but they soon find themselves prey to a reign of chaos unleashed by a rising criminal mastermind known to the terrified citizens of Gotham as the Joker.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/1/1c/The_Dark_Knight_%282008_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1206,
+  "title": "A Clockwork Orange",
+  "year": 1971,
+  "genres": [
+   "Ficção Científica",
+   "Drama"
+  ],
+  "duration": 136,
+  "maturity": null,
+  "popularity": 17.11,
+  "synopsis": "Demonic gang-leader Alex goes on the spree of rape, mugging and murder with his pack of \"droogs\". But he's a boy who also likes Beethoven's Ninth and a bit of \"the old in-out, in-out\". He later finds himself at the mercy of the state and its brainwashing experiment designed to take violence off the streets.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/7/73/A_Clockwork_Orange_%281971%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 2396,
+  "title": "Shakespeare in Love",
+  "year": 1998,
+  "genres": [
+   "Romance",
+   "História"
+  ],
+  "duration": 122,
+  "maturity": null,
+  "popularity": 13.81,
+  "synopsis": "Young Shakespeare is forced to stage his latest comedy, \"Romeo and Ethel, the Pirate's Daughter,\" before it's even written. When a lovely noblewoman auditions for a role, they fall into forbidden love -- and his play finds a new life (and title). As their relationship progresses, Shakespeare's comedy soon transforms into tragedy.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/e/e8/Shakespeare_in_Love_1998_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 39,
+  "title": "Clueless",
+  "year": 1995,
+  "genres": [
+   "Comédia",
+   "Drama",
+   "Romance"
+  ],
+  "duration": 97,
+  "maturity": null,
+  "popularity": 9.88,
+  "synopsis": "Shallow, rich and socially successful Cher is at the top of her Beverly Hills high school's pecking scale. Seeing herself as a matchmaker, Cher first coaxes two teachers into dating each other. Emboldened by her success, she decides to give hopelessly klutzy new student Tai a makeover. When Tai becomes more popular than she is, Cher realizes that her disapproving ex-stepbrother was right about how misguided she was -- and falls for him.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/5/5a/Clueless_film_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1732,
+  "title": "The Big Lebowski",
+  "year": 1998,
+  "genres": [
+   "Comédia",
+   "Crime"
+  ],
+  "duration": 117,
+  "maturity": null,
+  "popularity": 15.95,
+  "synopsis": "Jeffrey \"The Dude\" Lebowski, a Los Angeles slacker who only wants to bowl and drink white Russians, is mistaken for another Jeffrey Lebowski, a wheelchair-bound millionaire, and finds himself dragged into a strange series of events involving nihilists, adult film producers, ferrets, errant toes, and large sums of money.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/3/35/Biglebowskiposter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1961,
+  "title": "Rain Man",
+  "year": 1988,
+  "genres": [
+   "Drama"
+  ],
+  "duration": 133,
+  "maturity": null,
+  "popularity": 11.27,
+  "synopsis": "Selfish yuppie Charlie Babbitt's father left a fortune to his savant brother Raymond and a pittance to Charlie; they travel cross-country.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/b/b2/Rain_Man_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 111,
+  "title": "Taxi Driver",
+  "year": 1976,
+  "genres": [
+   "Crime",
+   "Drama"
+  ],
+  "duration": 114,
+  "maturity": null,
+  "popularity": 14.09,
+  "synopsis": "A mentally unstable Vietnam War veteran works as a night-time taxi driver in New York City where the perceived decadence and sleaze feeds his urge for violent action, attempting to save a preadolescent prostitute in the process.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/3/33/Taxi_Driver_%281976_film_poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1527,
+  "title": "The Fifth Element",
+  "year": 1997,
+  "genres": [
+   "Aventura",
+   "Fantasia",
+   "Ação",
+   "Suspense",
+   "Ficção Científica"
+  ],
+  "duration": 126,
+  "maturity": null,
+  "popularity": 24.31,
+  "synopsis": "In 2257, a taxi driver is unintentionally given the task of saving a young girl who is part of the key that will ensure the survival of humanity.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/6/65/Fifth_element_poster_%281997%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 919,
+  "title": "The Wizard of Oz",
+  "year": 1939,
+  "genres": [
+   "Aventura",
+   "Família",
+   "Fantasia"
+  ],
+  "duration": 102,
+  "maturity": null,
+  "popularity": 22.06,
+  "synopsis": "Young Dorothy finds herself in a magical world where she makes friends with a lion, a scarecrow and a tin man as they make their way along the yellow brick road to talk with the Wizard and ask for the things they miss most in their lives. The Wicked Witch of the West is the only thing that could stop them.",
+  "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Wizard_of_oz_movie_poster.jpg/500px-Wizard_of_oz_movie_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": 1968,
+  "title": "The Breakfast Club",
+  "year": 1985,
+  "genres": [
+   "Comédia",
+   "Drama"
+  ],
+  "duration": 97,
+  "maturity": null,
+  "popularity": 12.63,
+  "synopsis": "Five high school students, all different stereotypes, meet in detention, where they pour their hearts out to each other, and discover how they have a lot more in common than they thought.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/d/d1/The_Breakfast_Club_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 912,
+  "title": "Casablanca",
+  "year": 1942,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "duration": 102,
+  "maturity": null,
+  "popularity": 13.92,
+  "synopsis": "In Casablanca, Morocco in December 1941, a cynical American expatriate meets a former lover, with unforeseen complications.",
+  "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/CasablancaPoster-Gold.jpg/500px-CasablancaPoster-Gold.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": 349,
+  "title": "Clear and Present Danger",
+  "year": 1994,
+  "genres": [
+   "Ação",
+   "Drama",
+   "Suspense"
+  ],
+  "duration": 141,
+  "maturity": null,
+  "popularity": 7.51,
+  "synopsis": "CIA Analyst Jack Ryan is drawn into an illegal war fought by the US government against a Colombian drug cartel.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/3/36/Clear_and_Present_Danger_film.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 5445,
+  "title": "Minority Report",
+  "year": 2002,
+  "genres": [
+   "Ação",
+   "Suspense",
+   "Ficção Científica",
+   "Mistério"
+  ],
+  "duration": 145,
+  "maturity": null,
+  "popularity": 20.67,
+  "synopsis": "John Anderton is a top 'Precrime' cop in the late-21st century, when technology can predict crimes before they're committed. But Anderton becomes the quarry when another investigator targets him for a murder charge.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/4/44/Minority_Report_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 329,
+  "title": "Star Trek: Generations",
+  "year": 1994,
+  "genres": [
+   "Ficção Científica",
+   "Ação",
+   "Aventura",
+   "Suspense"
+  ],
+  "duration": 118,
+  "maturity": null,
+  "popularity": 8.11,
+  "synopsis": "Captain Jean-Luc Picard and the crew of the Enterprise-D find themselves at odds with the renegade scientist Soran who is destroying entire star systems. Only one man can help Picard stop Soran's scheme...and he's been dead for seventy-eight years.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/f/f5/S07-Star_Trek_Generations-poster_art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 4995,
+  "title": "A Beautiful Mind",
+  "year": 2001,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "duration": 135,
+  "maturity": null,
+  "popularity": 11.94,
+  "synopsis": "At Princeton University, John Nash struggles to make a worthwhile contribution to serve as his legacy to the world of mathematics. He finally makes a revolutionary breakthrough that will eventually earn him the Nobel Prize. After graduate school he turns to teaching, becoming romantically involved with his student Alicia. Meanwhile the government asks his help with breaking Soviet codes, which soon gets him involved in a terrifying conspiracy plot. Nash grows more and more paranoid until a discovery that turns his entire world upside down. Now it is only with Alicia's help that he will be able to recover his mental strength and regain his status as the great mathematician we know him as today..",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/b/b8/A_Beautiful_Mind_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 3996,
+  "title": "Crouching Tiger, Hidden Dragon",
+  "year": 2000,
+  "genres": [
+   "Aventura",
+   "Drama",
+   "Ação",
+   "Romance"
+  ],
+  "duration": 120,
+  "maturity": null,
+  "popularity": 19.94,
+  "synopsis": "Two warriors in pursuit of a stolen sword and a notorious fugitive are led to an impetuous, physically-skilled, teenage nobleman's daughter, who is at a crossroads in her life.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/2/27/Crouching_Tiger%2C_Hidden_Dragon_%28Chinese_poster%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 208,
+  "title": "Waterworld",
+  "year": 1995,
+  "genres": [
+   "Aventura",
+   "Ação"
+  ],
+  "duration": 135,
+  "maturity": null,
+  "popularity": 16.89,
+  "synopsis": "In a futuristic world where the polar ice caps have melted and made Earth a liquid planet, a beautiful barmaid rescues a mutant seafarer from a floating island prison. They escape, along with her young charge, Enola, and sail off aboard his ship. But the trio soon becomes the target of a menacing pirate who covets the map to 'Dryland' – which is tattooed on Enola's back.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/5/5f/Waterworld.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1917,
+  "title": "Armageddon",
+  "year": 1998,
+  "genres": [
+   "Ação",
+   "Suspense",
+   "Ficção Científica",
+   "Aventura"
+  ],
+  "duration": 151,
+  "maturity": null,
+  "popularity": 13.24,
+  "synopsis": "When an asteroid threatens to collide with Earth, NASA honcho Dan Truman determines the only way to stop it is to drill into its surface and detonate a nuclear bomb. This leads him to renowned driller Harry Stamper, who agrees to helm the dangerous space mission provided he can bring along his own hotshot crew. Among them is the cocksure A.J. who Harry thinks isn't good enough for his daughter, until the mission proves otherwise.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/f/fc/Armageddon-poster06.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1208,
+  "title": "Apocalypse Now",
+  "year": 1979,
+  "genres": [
+   "Drama",
+   "Guerra"
+  ],
+  "duration": 153,
+  "maturity": null,
+  "popularity": 13.6,
+  "synopsis": "At the height of the Vietnam war, Captain Benjamin Willard is sent on a dangerous mission that, officially, \"does not exist, nor will it ever exist.\" His goal is to locate - and eliminate - a mysterious Green Beret Colonel named Walter Kurtz, who has been leading his personal army on illegal guerrilla missions into enemy territory.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/e/ec/Apocalypse_Now_Redux.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1259,
+  "title": "Stand by Me",
+  "year": 1986,
+  "genres": [
+   "Crime",
+   "Drama"
+  ],
+  "duration": 89,
+  "maturity": null,
+  "popularity": 15.21,
+  "synopsis": "After the death of a friend, a writer recounts a boyhood journey to find the body of a missing boy.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/7/74/Stand_By_Me_1986_American_Theatrical_Release_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 2683,
+  "title": "Austin Powers: The Spy Who Shagged Me",
+  "year": 1999,
+  "genres": [
+   "Aventura",
+   "Comédia",
+   "Crime",
+   "Ficção Científica"
+  ],
+  "duration": 95,
+  "maturity": null,
+  "popularity": 13.98,
+  "synopsis": "When diabolical genius, Dr. Evil travels back in time to steal superspy Austin Powers's ‘mojo’, Austin must return to the swingin' '60s himself – with the help of American agent, Felicity Shagwell – to stop the dastardly plan. Once there, Austin faces off against Dr. Evil's army of minions and saves the world in his own unbelievably groovy way.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/f/ff/Austin_Powers-_The_Spy_Who_Shagged_Me.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 2706,
+  "title": "American Pie",
+  "year": 1999,
+  "genres": [
+   "Comédia",
+   "Romance"
+  ],
+  "duration": 95,
+  "maturity": null,
+  "popularity": 18.34,
+  "synopsis": "At a high-school party, four friends find that losing their collective virginity isn't as easy as they had thought. But they still believe that they need to do so before college. To motivate themselves, they enter a pact to all \"score.\" by their senior prom.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/c/c8/American_Pie1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 6874,
+  "title": "Kill Bill: Vol. 1",
+  "year": 2003,
+  "genres": [
+   "Ação",
+   "Crime"
+  ],
+  "duration": 111,
+  "maturity": null,
+  "popularity": 25.26,
+  "synopsis": "An assassin is shot at the altar by her ruthless employer, Bill and other members of their assassination circle – but 'The Bride' lives to plot her vengeance. Setting out for some payback, she makes a death list and hunts down those who wronged her, saving Bill for last.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/2/2c/Kill_Bill_Volume_1.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 79132,
+  "title": "Inception",
+  "year": 2010,
+  "genres": [
+   "Ação",
+   "Suspense",
+   "Ficção Científica",
+   "Mistério",
+   "Aventura"
+  ],
+  "duration": 148,
+  "maturity": null,
+  "popularity": 29.11,
+  "synopsis": "Cobb, a skilled thief who commits corporate espionage by infiltrating the subconscious of his targets is offered a chance to regain his old life as payment for a task considered to be impossible: \"inception\", the implantation of another person's idea into a target's subconscious.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/2/2e/Inception_%282010%29_theatrical_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 292,
+  "title": "Outbreak",
+  "year": 1995,
+  "genres": [
+   "Ação",
+   "Drama",
+   "Ficção Científica",
+   "Suspense"
+  ],
+  "duration": 127,
+  "maturity": null,
+  "popularity": 13.68,
+  "synopsis": "A deadly airborne virus finds its way into the USA and starts killing off people at an epidemic rate. Col Sam Daniels' job is to stop the virus spreading from a small town, which must be quarantined, and to prevent an over reaction by the White House.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/0/08/Outbreak_movie.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 454,
+  "title": "The Firm",
+  "year": 1993,
+  "genres": [
+   "Drama",
+   "Mistério",
+   "Suspense"
+  ],
+  "duration": 154,
+  "maturity": null,
+  "popularity": 9.68,
+  "synopsis": "Mitch McDeere is a young man with a promising future in Law. About to sit his Bar exam, he is approached by 'The Firm' and made an offer he doesn't refuse. Seduced by the money and gifts showered on him, he is totally oblivious to the more sinister side of his company. Then, two Associates are murdered. The FBI contact him, asking him for information and suddenly his life is ruined. He has a choice - work with the FBI, or stay with the Firm. Either way he will lose his life as he knows it. Mitch figures the only way out is to follow his own plan...",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/f/ff/Firm_ver2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 223,
+  "title": "Clerks",
+  "year": 1994,
+  "genres": [
+   "Comédia"
+  ],
+  "duration": 92,
+  "maturity": null,
+  "popularity": 10.51,
+  "synopsis": "Convenience and video store clerks Dante and Randal are sharp-witted, potty-mouthed and bored out of their minds. So in between needling customers, the counter jockeys play hockey on the roof, visit a funeral home and deal with their love lives.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/6/65/Clerks_movie_poster%3B_Just_because_they_serve_you_---_.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1387,
+  "title": "Jaws",
+  "year": 1975,
+  "genres": [
+   "Terror",
+   "Suspense",
+   "Aventura"
+  ],
+  "duration": 124,
+  "maturity": null,
+  "popularity": 19.73,
+  "synopsis": "An insatiable great white shark terrorizes the townspeople of Amity Island, The police chief, an oceanographer and a grizzled shark hunter seek to destroy the bloodthirsty beast.",
+  "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Jaws_movie_poster.jpg/500px-Jaws_movie_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": 2987,
+  "title": "Who Framed Roger Rabbit",
+  "year": 1988,
+  "genres": [
+   "Fantasia",
+   "Animação",
+   "Comédia",
+   "Crime",
+   "Família"
+  ],
+  "duration": 104,
+  "maturity": null,
+  "popularity": 16.79,
+  "synopsis": "'Toon star Roger is worried that his wife Jessica is playing pattycake with someone else, so the studio hires detective Eddie Valiant to snoop on her. But the stakes are quickly raised when Marvin Acme is found dead and Roger is the prime suspect.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/3/32/Movie_poster_who_framed_roger_rabbit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 2797,
+  "title": "Big",
+  "year": 1988,
+  "genres": [
+   "Fantasia",
+   "Drama",
+   "Comédia",
+   "Romance",
+   "Família"
+  ],
+  "duration": 104,
+  "maturity": null,
+  "popularity": 9.56,
+  "synopsis": "A young boy, Josh Baskin makes a wish at a carnival machine to be big. He wakes up the following morning to find that it has been granted and his body has grown older overnight. But he is still the same 13-year-old boy inside. Now he must learn how to cope with the unfamiliar world of grown-ups including getting a job and having his first romantic encounter with a woman. What will he find out about this strange world?",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/b/be/Big_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 2329,
+  "title": "American History X",
+  "year": 1998,
+  "genres": [
+   "Drama"
+  ],
+  "duration": 119,
+  "maturity": null,
+  "popularity": 18.16,
+  "synopsis": "Derek Vineyard is paroled after serving 3 years in prison for killing two thugs who tried to break into/steal his truck. Through his brother, Danny Vineyard's narration, we learn that before going to prison, Derek was a skinhead and the leader of a violent white supremacist gang that committed acts of racial crime throughout L.A. and his actions greatly influenced Danny. Reformed and fresh out of prison, Derek severs contact with the gang and becomes determined to keep Danny from going down the same violent path as he did.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/3/39/American_History_X_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 2,
+  "title": "Jumanji",
+  "year": 1995,
+  "genres": [
+   "Aventura",
+   "Fantasia",
+   "Família"
+  ],
+  "duration": 104,
+  "maturity": null,
+  "popularity": 17.02,
+  "synopsis": "When siblings Judy and Peter discover an enchanted board game that opens the door to a magical world, they unwittingly invite Alan -- an adult who's been trapped inside the game for 26 years -- into their living room. Alan's only hope for freedom is to finish the game, which proves risky as all three find themselves running from giant rhinoceroses, evil monkeys and other terrifying creatures.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/b/b6/Jumanji_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 288,
+  "title": "Natural Born Killers",
+  "year": 1994,
+  "genres": [
+   "Crime",
+   "Suspense",
+   "Drama"
+  ],
+  "duration": 119,
+  "maturity": null,
+  "popularity": 11.23,
+  "synopsis": "Two victims of traumatized childhoods become lovers and psychopathic serial murderers irresponsibly glorified by the mass media.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/a/a5/Natural_Born_Killers.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1517,
+  "title": "Austin Powers: International Man of Mystery",
+  "year": 1997,
+  "genres": [
+   "Ficção Científica",
+   "Comédia",
+   "Crime"
+  ],
+  "duration": 94,
+  "maturity": null,
+  "popularity": 11.75,
+  "synopsis": "As a swingin' fashion photographer by day and a groovy British superagent by night, Austin Powers is the '60s' most shagadelic spy, baby! But can he stop megalomaniac Dr. Evil after the bald villain freezes himself and unthaws in the '90s? With the help of sexy sidekick Vanessa Kensington, he just might.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/d/d7/Austin_Powers_International_Man_of_Mystery_theatrical_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 7361,
+  "title": "Eternal Sunshine of the Spotless Mind",
+  "year": 2004,
+  "genres": [
+   "Ficção Científica",
+   "Drama",
+   "Romance"
+  ],
+  "duration": 108,
+  "maturity": null,
+  "popularity": 12.91,
+  "synopsis": "Joel Barish, heartbroken that his girlfriend underwent a procedure to erase him from her memory, decides to do the same. However, as he watches his memories of her fade away, he realises that he still loves her, and may be too late to correct his mistake.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/a/a4/Eternal_Sunshine_of_the_Spotless_Mind.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 434,
+  "title": "Cliffhanger",
+  "year": 1993,
+  "genres": [
+   "Ação",
+   "Aventura",
+   "Suspense"
+  ],
+  "duration": 112,
+  "maturity": null,
+  "popularity": 9.83,
+  "synopsis": "A year after losing his friend in a tragic 4,000-foot fall, former ranger Gabe Walker and his partner, Hal, are called to return to the same peak to rescue a group of stranded climbers, only to learn the climbers are actually thieving hijackers who are looking for boxes full of money.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/4/4a/Cliffhanger_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 2791,
+  "title": "Airplane!",
+  "year": 1980,
+  "genres": [
+   "Comédia"
+  ],
+  "duration": 88,
+  "maturity": null,
+  "popularity": 13.06,
+  "synopsis": "Alcoholic pilot, Ted Striker has developed a fear of flying due to wartime trauma, but nevertheless boards a passenger jet in an attempt to woo back his stewardess girlfriend. Food poisoning decimates the passengers and crew, leaving it up to Striker to land the plane with the help of a glue-sniffing air traffic controller and Striker's vengeful former Air Force captain, who must both talk him down.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/2/21/Airplane%21_%281980_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1393,
+  "title": "Jerry Maguire",
+  "year": 1996,
+  "genres": [
+   "Comédia",
+   "Drama",
+   "Romance"
+  ],
+  "duration": 139,
+  "maturity": null,
+  "popularity": 11.81,
+  "synopsis": "Jerry Maguire used to be a typical sports agent: willing to do just about anything he could to get the biggest possible contracts for his clients, plus a nice commission for himself. Then, one day, he suddenly has second thoughts about what he's really doing. When he voices these doubts, he ends up losing his job and all of his clients, save Rod Tidwell, an egomaniacal football player.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/e/ea/Jerry_Maguire_movie_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 2502,
+  "title": "Office Space",
+  "year": 1999,
+  "genres": [
+   "Comédia",
+   "Crime"
+  ],
+  "duration": 89,
+  "maturity": null,
+  "popularity": 12.33,
+  "synopsis": "Three office workers strike back at their evil employers by hatching a hapless attempt to embezzle money.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/8/8e/Office_space_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 2355,
+  "title": "A Bug's Life",
+  "year": 1998,
+  "genres": [
+   "Aventura",
+   "Animação",
+   "Comédia",
+   "Família"
+  ],
+  "duration": 95,
+  "maturity": null,
+  "popularity": 16.87,
+  "synopsis": "On behalf of \"oppressed bugs everywhere,\" an inventive ant named Flik hires a troupe of warrior bugs to defend his bustling colony from a horde of freeloading grasshoppers led by the evil-minded Hopper.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/c/cc/A_Bug%27s_Life.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 4896,
+  "title": "Harry Potter and the Philosopher's Stone",
+  "year": 2001,
+  "genres": [
+   "Aventura",
+   "Fantasia",
+   "Família"
+  ],
+  "duration": 152,
+  "maturity": null,
+  "popularity": 38.19,
+  "synopsis": "Harry Potter has lived under the stairs at his aunt and uncle's house his whole life. But on his 11th birthday, he learns he's a powerful wizard -- with a place waiting for him at the Hogwarts School of Witchcraft and Wizardry. As he learns to harness his newfound powers with the help of the school's kindly headmaster, Harry uncovers the truth about his parents' deaths -- and about the villain who's to blame.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/7/7a/Harry_Potter_and_the_Philosopher%27s_Stone_banner.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 33794,
+  "title": "Batman Begins",
+  "year": 2005,
+  "genres": [
+   "Ação",
+   "Crime",
+   "Drama"
+  ],
+  "duration": 140,
+  "maturity": null,
+  "popularity": 28.51,
+  "synopsis": "Driven by tragedy, billionaire Bruce Wayne dedicates his life to uncovering and defeating the corruption that plagues his home, Gotham City.  Unable to work within the system, he instead creates a new identity, a symbol of fear for the criminal underworld - The Batman.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/a/af/Batman_Begins_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 750,
+  "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+  "year": 1964,
+  "genres": [
+   "Drama",
+   "Comédia",
+   "Guerra"
+  ],
+  "duration": 95,
+  "maturity": null,
+  "popularity": 9.8,
+  "synopsis": "Insane General Jack D. Ripper initiates a nuclear strike on the Soviet Union. As soon as the actions of General \"Buck\" Turgidson are discovered, a war room full of politicians, generals and a Russian diplomat all frantically try to stop the nuclear strike. Near the end is a scene that is probably the most uniquely unforgettable performance of Slim Pickens in his movie career. Peter Sellers plays multiple roles in this film.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/e/e6/Dr._Strangelove_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1222,
+  "title": "Full Metal Jacket",
+  "year": 1987,
+  "genres": [
+   "Drama",
+   "Guerra"
+  ],
+  "duration": 116,
+  "maturity": null,
+  "popularity": 13.94,
+  "synopsis": "A pragmatic U.S. Marine observes the dehumanizing effects the U.S.-Vietnam War has on his fellow recruits from their brutal boot camp training to the bloody street fighting in Hue.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/9/99/Full_Metal_Jacket_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 2174,
+  "title": "Beetlejuice",
+  "year": 1988,
+  "genres": [
+   "Fantasia",
+   "Comédia"
+  ],
+  "duration": 92,
+  "maturity": null,
+  "popularity": 10.63,
+  "synopsis": "Thanks to an untimely demise via drowning, a young couple end up as poltergeists in their New England farmhouse, where they fail to meet the challenge of scaring away the insufferable new owners, who want to make drastic changes. In desperation, the undead newlyweds turn to an expert frightmeister, but he's got a diabolical agenda of his own.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/7/76/Beetlejuice_%281988_film_poster%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 2916,
+  "title": "Total Recall",
+  "year": 1990,
+  "genres": [
+   "Ação",
+   "Aventura",
+   "Ficção Científica"
+  ],
+  "duration": 113,
+  "maturity": null,
+  "popularity": 12.95,
+  "synopsis": "Construction worker Douglas Quaid discovers a memory chip in his brain during a virtual-reality trip. He also finds that his past has been invented to conceal a plot of planetary domination. Soon, he's off to Mars to find out who he is and who planted the chip.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/2/2d/Total_Recall_%281990_film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 36,
+  "title": "Dead Man Walking",
+  "year": 1995,
+  "genres": [
+   "Drama"
+  ],
+  "duration": 122,
+  "maturity": null,
+  "popularity": 6.89,
+  "synopsis": "A justice drama based on a true story about a man on death row who in his last days forms a strong relationship with a nun who teaches him forgiveness and gives him spirituality as she accompanies him to his execution. Susan Sarandon won an Oscar for best female actress for her convincing portrayal of Sister Helen Prejean.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/c/c0/Deadmanwalkingp.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 6,
+  "title": "Heat",
+  "year": 1995,
+  "genres": [
+   "Ação",
+   "Crime",
+   "Drama",
+   "Suspense"
+  ],
+  "duration": 170,
+  "maturity": null,
+  "popularity": 17.92,
+  "synopsis": "Obsessive master thief, Neil McCauley leads a top-notch crew on various insane heists throughout Los Angeles while a mentally unstable detective, Vincent Hanna pursues him without rest. Each man recognizes and respects the ability and the dedication of the other even though they are aware their cat-and-mouse game may end in violence.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/6/6c/Heatposter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 3147,
+  "title": "The Green Mile",
+  "year": 1999,
+  "genres": [
+   "Fantasia",
+   "Drama",
+   "Crime"
+  ],
+  "duration": 189,
+  "maturity": null,
+  "popularity": 19.97,
+  "synopsis": "A supernatural tale set on death row in a Southern prison, where gentle giant John Coffey possesses the mysterious power to heal people's ailments. When the cellblock's head guard, Paul Edgecomb, recognizes Coffey's miraculous gift, he tries desperately to help stave off the condemned man's execution.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/e/e2/The_Green_Mile_%28movie_poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 7438,
+  "title": "Kill Bill: Vol. 2",
+  "year": 2004,
+  "genres": [
+   "Ação",
+   "Crime",
+   "Suspense"
+  ],
+  "duration": 136,
+  "maturity": null,
+  "popularity": 21.53,
+  "synopsis": "The Bride unwaveringly continues on her roaring rampage of revenge against the band of assassins who had tried to kill her and her unborn child. She visits each of her former associates one-by-one, checking off the victims on her Death List Five until there's nothing left to do … but kill Bill.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/c/c4/Kill_Bill_Volume_2.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 185,
+  "title": "The Net",
+  "year": 1995,
+  "genres": [
+   "Crime",
+   "Drama",
+   "Mistério",
+   "Suspense",
+   "Ação"
+  ],
+  "duration": 114,
+  "maturity": null,
+  "popularity": 13.3,
+  "synopsis": "Angela Bennett is a freelance software engineer who lives in a world of computer technology. When a cyber friend asks Bennett to debug a new game, she inadvertently becomes involved in a conspiracy that will soon turn her life upside down. While on vacation in Mexico, her purse is stolen. She soon finds that people and events may not be what they seem as she becomes the target of an assassination. Her vacation is ruined.  She gets a new passport at the U.S. Embassy in Mexico but it has the wrong name, Ruth Marx. When she returns to the U.S. to sort things out, she discovers that Ruth Marx has an unsavory past and a lengthy  police record. To make matters worse, another person has assumed her real identity ...",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/0/0d/Netposter1995.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 339,
+  "title": "While You Were Sleeping",
+  "year": 1995,
+  "genres": [
+   "Comédia",
+   "Drama",
+   "Romance"
+  ],
+  "duration": 103,
+  "maturity": null,
+  "popularity": 15.78,
+  "synopsis": "A love story built on a misunderstanding. A transit worker pulls commuter Peter off the tracks after he's mugged. But while he's in a coma, his family mistakenly thinks she's Peter's fiancée, and she doesn't correct them. Things get more complicated when she falls for his brother, who's not quite sure that she's who she claims to be.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/e/e6/Whilesleepingposter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1258,
+  "title": "The Shining",
+  "year": 1980,
+  "genres": [
+   "Terror",
+   "Suspense"
+  ],
+  "duration": 144,
+  "maturity": null,
+  "popularity": 19.61,
+  "synopsis": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/1/1d/The_Shining_%281980%29_U.K._release_poster_-_The_tide_of_terror_that_swept_America_IS_HERE.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 25,
+  "title": "Leaving Las Vegas",
+  "year": 1995,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "duration": 112,
+  "maturity": null,
+  "popularity": 10.33,
+  "synopsis": "Ben Sanderson, an alcoholic Hollywood screenwriter who lost everything because of his drinking, arrives in Las Vegas to drink himself to death. There, he meets and forms an uneasy friendship and non-interference pact with prostitute Sera.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/3/39/Leaving_las_vegas_ver1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1225,
+  "title": "Amadeus",
+  "year": 1984,
+  "genres": [
+   "Drama",
+   "História",
+   "Música"
+  ],
+  "duration": 160,
+  "maturity": null,
+  "popularity": 12.68,
+  "synopsis": "The incredible story of genius musician Wolfgang Amadeus Mozart, told in flashback by his peer and secret rival Antonio Salieri – now confined to an insane asylum.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/2/2f/Amadeusmov.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 5418,
+  "title": "The Bourne Identity",
+  "year": 2002,
+  "genres": [
+   "Ação",
+   "Drama",
+   "Mistério",
+   "Suspense"
+  ],
+  "duration": 119,
+  "maturity": null,
+  "popularity": 21.04,
+  "synopsis": "Wounded to the brink of death and suffering from amnesia, Jason Bourne is rescued at sea by a fisherman. With nothing to go on but a Swiss bank account number, he starts to reconstruct his life, but finds that many people he encounters want him dead. However, Bourne realizes that he has the combat and mental skills of a world-class spy – but who does he work for?",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/4/49/The_Bourne_Identity_%282002%29_US_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1784,
+  "title": "As Good as It Gets",
+  "year": 1997,
+  "genres": [
+   "Comédia",
+   "Romance"
+  ],
+  "duration": 139,
+  "maturity": null,
+  "popularity": 9.37,
+  "synopsis": "New York City. Melvin Udall, a cranky, bigoted, obsessive-compulsive writer, finds his life turned upside down when neighboring gay artist Simon is hospitalized and his dog is entrusted to Melvin. In addition, Carol, the only waitress who will tolerate him, must leave work to care for her sick son, making it impossible for Melvin to eat breakfast.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/d/dc/As_good_as_it_gets.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 3897,
+  "title": "Almost Famous",
+  "year": 2000,
+  "genres": [
+   "Drama",
+   "Música"
+  ],
+  "duration": 122,
+  "maturity": null,
+  "popularity": 9.09,
+  "synopsis": "Almost Famous is an autobiographical inspired film about a 15-year-old who is hired by Rolling Stone magazine to follow and interview a rock band during their tour. A film about growing up, first love, disappointment, and the life of a rock star.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/d/dd/Almost_famous_poster1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 3751,
+  "title": "Chicken Run",
+  "year": 2000,
+  "genres": [
+   "Animação",
+   "Comédia",
+   "Família"
+  ],
+  "duration": 84,
+  "maturity": null,
+  "popularity": 11.83,
+  "synopsis": "Having been hopelessly repressed and facing eventual certain death at the British chicken farm where they are held, Rocky the american rooster and Ginger the chicken decide to rebel against the evil Mr. and Mrs. Tweedy, the farm's owners. Rocky and Ginger lead their fellow chickens in a great escape from the murderous farmers and their farm of doom.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/0/00/Chicken_run_ver1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 2324,
+  "title": "Life Is Beautiful",
+  "year": 1997,
+  "genres": [
+   "Comédia",
+   "Drama"
+  ],
+  "duration": 116,
+  "maturity": null,
+  "popularity": 39.39,
+  "synopsis": "A touching story of an Italian book seller of Jewish ancestry who lives in his own little fairy tale. His creative and happy life would come to an abrupt halt when his entire family is deported to a concentration camp during World War II. While locked up he tries to convince his son that the whole thing is just a game.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/7/7c/Vitaebella.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 5989,
+  "title": "Catch Me If You Can",
+  "year": 2002,
+  "genres": [
+   "Drama",
+   "Crime"
+  ],
+  "duration": 141,
+  "maturity": null,
+  "popularity": 19.83,
+  "synopsis": "A true story about Frank Abagnale Jr. who, before his 19th birthday, successfully conned millions of dollars worth of checks as a Pan Am pilot, doctor, and legal prosecutor. An FBI agent makes it his mission to put him behind bars. But Frank not only eludes capture, he revels in the pursuit.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/4/4d/Catch_Me_If_You_Can_2002_movie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 2011,
+  "title": "Back to the Future Part II",
+  "year": 1989,
+  "genres": [
+   "Aventura",
+   "Comédia",
+   "Família",
+   "Ficção Científica"
+  ],
+  "duration": 108,
+  "maturity": null,
+  "popularity": 13.69,
+  "synopsis": "Marty and Doc are at it again in this wacky sequel to the 1985 blockbuster as the time-traveling duo head to 2015 to nip some McFly family woes in the bud. But things go awry thanks to bully Biff Tannen and a pesky sports almanac. In a last-ditch attempt to set things straight, Marty finds himself bound for 1955 and face to face with his teenage parents -- again.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/c/c2/Back_to_the_Future_Part_II.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 2115,
+  "title": "Indiana Jones and the Temple of Doom",
+  "year": 1984,
+  "genres": [
+   "Aventura",
+   "Ação"
+  ],
+  "duration": 118,
+  "maturity": null,
+  "popularity": 15.8,
+  "synopsis": "After arriving in India, Indiana Jones is asked by a desperate village to find a mystical stone. He agrees – and stumbles upon a secret cult plotting a terrible plan in the catacombs of an ancient palace.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/1/10/Indiana_Jones_and_the_Temple_of_Doom_PosterB.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1610,
+  "title": "The Hunt for Red October",
+  "year": 1990,
+  "genres": [
+   "Ação",
+   "Aventura",
+   "Suspense"
+  ],
+  "duration": 134,
+  "maturity": null,
+  "popularity": 15.91,
+  "synopsis": "A new Soviet nuclear missile sub (a Boomer) heading out on her maiden voyage that is being tracked by a Los Angeles class American submarine suddenly goes silent and \"disappears\". This focuses the attention of both U.S. Intelligence and the U.S. Navy on the Russian Sub Commander .  When it is determined that the silent Soviet Boomer may be headed for American coastal waters panic ensues. A CIA analyst, Jack Ryan,  convinces the brass that the Boomer's commander may intend something other than a nuclear first strike in mind. A perilous and tense cat-and-mouse game ensues.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/3/36/The_Hunt_for_Red_October_movie_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 4022,
+  "title": "Cast Away",
+  "year": 2000,
+  "genres": [
+   "Aventura",
+   "Drama"
+  ],
+  "duration": 143,
+  "maturity": null,
+  "popularity": 21.3,
+  "synopsis": "Chuck, a top international manager for FedEx, and Kelly, a Ph.D. student, are in love and heading towards marriage. Then Chuck's plane to Malaysia ditches at sea during a terrible storm. He's the only survivor, and he washes up on a tiny island with nothing but some flotsam and jetsam from the aircraft's cargo.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/a/a7/Cast_away_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 4027,
+  "title": "O Brother, Where Art Thou?",
+  "year": 2000,
+  "genres": [
+   "Ação",
+   "Aventura",
+   "Comédia"
+  ],
+  "duration": 106,
+  "maturity": null,
+  "popularity": 12.43,
+  "synopsis": "In the deep south during the 1930s, three escaped convicts search for hidden treasure while a relentless lawman pursues them. On their journey they come across many comical characters and incredible situations. Based upon Homer's 'Odyssey'.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/5/5b/O_brother_where_art_thou_ver1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 442,
+  "title": "Demolition Man",
+  "year": 1993,
+  "genres": [
+   "Crime",
+   "Ação",
+   "Ficção Científica"
+  ],
+  "duration": 115,
+  "maturity": null,
+  "popularity": 11.63,
+  "synopsis": "Simon Phoenix, a violent criminal cryogenically frozen in 1996, has escaped during a parole hearing in 2032 in the utopia of San Angeles. Police are incapable of dealing with his violent ways and turn to his captor, John Spartan, who had also been cryogenically frozen when wrongfully accused of killing 30 innocent people while apprehending Phoenix.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/0/05/Demolition_man.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 21,
+  "title": "Get Shorty",
+  "year": 1995,
+  "genres": [
+   "Comédia",
+   "Suspense",
+   "Crime"
+  ],
+  "duration": 105,
+  "maturity": null,
+  "popularity": 12.67,
+  "synopsis": "Chili Palmer is a Miami mobster who gets sent by his boss, the psychopathic \"Bones\" Barboni, to collect a bad debt from Harry Zimm, a Hollywood producer who specializes in cheesy horror films. When Chili meets Harry's leading lady, the romantic sparks fly. After pitching his own life story as a movie idea, Chili learns that being a mobster and being a Hollywood producer really aren't all that different.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/8/81/Get_shorty.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 4011,
+  "title": "Snatch",
+  "year": 2000,
+  "genres": [
+   "Suspense",
+   "Crime"
+  ],
+  "duration": 103,
+  "maturity": null,
+  "popularity": 14.01,
+  "synopsis": "The second film from British director Guy Ritchie. Snatch tells an obscure story similar to his first fast-paced crazy character-colliding filled film “Lock, Stock and Two Smoking Barrels.” There are two overlapping stories here – one is the search for a stolen diamond, and the other about a boxing promoter who’s having trouble with a psychotic gangster.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/a/a7/Snatch_ver4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1246,
+  "title": "Dead Poets Society",
+  "year": 1989,
+  "genres": [
+   "Drama"
+  ],
+  "duration": 129,
+  "maturity": null,
+  "popularity": 19.91,
+  "synopsis": "At an elite, old-fashioned boarding school in New England, a passionate English teacher inspires his students to rebel against convention and seize the potential of every day, courting the disdain of the stern headmaster.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/8/86/Dead_poets_society.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1220,
+  "title": "The Blues Brothers",
+  "year": 1980,
+  "genres": [
+   "Música",
+   "Comédia",
+   "Ação",
+   "Crime"
+  ],
+  "duration": 133,
+  "maturity": null,
+  "popularity": 10.08,
+  "synopsis": "Jake Blues is just out of jail, and teams up with his brother, Elwood on a 'mission from God' to raise funds for the orphanage in which they grew up. The only thing they can do is do what they do best – play music – so they get their old band together and they're on their way, while getting in a bit of trouble here and there.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/a/ae/Bluesbrothersmovieposter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 104,
+  "title": "Happy Gilmore",
+  "year": 1996,
+  "genres": [
+   "Comédia"
+  ],
+  "duration": 92,
+  "maturity": null,
+  "popularity": 9.59,
+  "synopsis": "Failed hockey player-turned-golf whiz Happy Gilmore -- whose unconventional approach and antics on the grass courts the ire of rival Shooter McGavin -- is determined to win a PGA tournament so he can save his granny's house with the prize money. Meanwhile, an attractive tour publicist tries to soften Happy's image.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/b/be/Happygilmoreposter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 2012,
+  "title": "Back to the Future Part III",
+  "year": 1990,
+  "genres": [
+   "Aventura",
+   "Comédia",
+   "Família",
+   "Ficção Científica"
+  ],
+  "duration": 118,
+  "maturity": null,
+  "popularity": 13.04,
+  "synopsis": "The final installment of the Back to the Future trilogy finds Marty digging the trusty DeLorean out of a mineshaft and looking up Doc in the Wild West of 1885. But when their time machine breaks down, the travelers are stranded in a land of spurs. More problems arise when Doc falls for pretty schoolteacher Clara Clayton, and Marty tangles with Buford Tannen.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/4/4e/Back_to_the_Future_Part_III.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 141,
+  "title": "The Birdcage",
+  "year": 1996,
+  "genres": [
+   "Comédia"
+  ],
+  "duration": 117,
+  "maturity": null,
+  "popularity": 6.5,
+  "synopsis": "A gay cabaret owner and his drag queen companion agree to put up a false straight front so that their son can introduce them to his fiancé's right-wing moralistic parents.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/7/76/Birdcage_imp.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 4878,
+  "title": "Donnie Darko",
+  "year": 2001,
+  "genres": [
+   "Fantasia",
+   "Drama",
+   "Mistério"
+  ],
+  "duration": 113,
+  "maturity": null,
+  "popularity": 18.3,
+  "synopsis": "After narrowly escaping a bizarre accident, a troubled teenager is plagued by visions of a large bunny rabbit that manipulates him to commit a series of crimes.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/d/db/Donnie_Darko_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 95,
+  "title": "Broken Arrow",
+  "year": 1996,
+  "genres": [
+   "Ação",
+   "Aventura",
+   "Drama",
+   "Suspense"
+  ],
+  "duration": 108,
+  "maturity": null,
+  "popularity": 14.96,
+  "synopsis": "When rogue stealth-fighter pilot Vic Deakins deliberately drops off the radar while on maneuvers, the Air Force ends up with two stolen nuclear warheads -- and Deakins's co-pilot, Riley Hale, is the military's only hope for getting them back. Traversing the deserted canyons of Utah, Hale teams with park ranger Terry Carmichael to put Deakins back in his box.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/9/91/Broken-Arrow-poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1584,
+  "title": "Contact",
+  "year": 1997,
+  "genres": [
+   "Drama",
+   "Ficção Científica",
+   "Mistério"
+  ],
+  "duration": 150,
+  "maturity": null,
+  "popularity": 14.37,
+  "synopsis": "Contact is a science fiction film about an encounter with alien intelligence. Based on the novel by Carl Sagan the film starred Jodie Foster as the one chosen scientist who must make some difficult decisions between her beliefs, the truth, and reality.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/7/75/Contact_ver2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 19,
+  "title": "Ace Ventura: When Nature Calls",
+  "year": 1995,
+  "genres": [
+   "Crime",
+   "Comédia",
+   "Aventura"
+  ],
+  "duration": 90,
+  "maturity": null,
+  "popularity": 8.21,
+  "synopsis": "Summoned from an ashram in Tibet, Ace finds himself on a perilous journey into the jungles of Africa to find Shikaka, the missing sacred animal of the friendly Wachati tribe. He must accomplish this before the wedding of the Wachati's Princess to the prince of the warrior Wachootoos. If Ace fails, the result will be a vicious tribal war.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/b/b9/AceVenturaWhenNatureCallsposter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 904,
+  "title": "Rear Window",
+  "year": 1954,
+  "genres": [
+   "Drama",
+   "Mistério",
+   "Suspense"
+  ],
+  "duration": 112,
+  "maturity": null,
+  "popularity": 17.91,
+  "synopsis": "Professional photographer L.B. \"Jeff\" Jeffries breaks his leg while getting an action shot at an auto race. Confined to his New York apartment, he spends his time looking out of the rear window observing the neighbors. He begins to suspect that a man across the courtyard may have murdered his wife. Jeff enlists the help of his high society fashion-consultant girlfriend Lisa Freemont and his visiting nurse Stella to investigate.",
+  "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Rear_Window_film_poster.jpg/500px-Rear_Window_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": 1080,
+  "title": "Life of Brian",
+  "year": 1979,
+  "genres": [
+   "Comédia"
+  ],
+  "duration": 94,
+  "maturity": null,
+  "popularity": 10.71,
+  "synopsis": "Brian Cohen is an average young Jewish man, but through a series of ridiculous events, he gains a reputation as the Messiah. When he's not dodging his followers or being scolded by his shrill mother, the hapless Brian has to contend with the pompous Pontius Pilate and acronym-obsessed members of a separatist movement. Rife with Monty Python's signature absurdity, the tale finds Brian's life paralleling Biblical lore, albeit with many more laughs.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/1/18/Lifeofbrianfilmposter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 300,
+  "title": "Quiz Show",
+  "year": 1994,
+  "genres": [
+   "História",
+   "Drama"
+  ],
+  "duration": 133,
+  "maturity": null,
+  "popularity": 7.77,
+  "synopsis": "Quiz Show is a 1994 American historical drama film which tells the true story of the Twenty One quiz show scandal of the 1950s.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/2/22/QuizShowPoster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 551,
+  "title": "The Nightmare Before Christmas",
+  "year": 1993,
+  "genres": [
+   "Fantasia",
+   "Animação",
+   "Família"
+  ],
+  "duration": 76,
+  "maturity": null,
+  "popularity": 17.73,
+  "synopsis": "Tired of scaring humans every October 31 with the same old bag of tricks, Jack Skellington, the spindly king of Halloween Town, kidnaps Santa Claus and plans to deliver shrunken heads and other ghoulish gifts to children on Christmas morning. But as Christmas approaches, Jack's rag-doll girlfriend, Sally, tries to foil his misguided plans.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/9/9a/The_nightmare_before_christmas_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 440,
+  "title": "Dave",
+  "year": 1993,
+  "genres": [
+   "Comédia"
+  ],
+  "duration": 110,
+  "maturity": null,
+  "popularity": 13.7,
+  "synopsis": "Bill Mitchell is the philandering and distant President of the United States. Dave Kovic is a sweet-natured and caring Temp Agency operator, who by a staggering coincidence looks exactly like the President. As such, when Mitchell wants to escape an official luncheon, the Secret Service hires Dave to stand in for him. Unfortunately, Mitchell suffers a severe stroke whilst having sex with one of his aides, and Dave finds himself stuck in the role indefinitely. The corrupt and manipulative Chief of Staff, Bob Alexander, plans to use Dave to elevate himself to the White House - but unfortunately, he doesn't count on Dave enjoying himself in office, using his luck to make the country a better place, and falling in love with the beautiful First Lady...",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/8/80/Dave_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1380,
+  "title": "Grease",
+  "year": 1978,
+  "genres": [
+   "Romance"
+  ],
+  "duration": 110,
+  "maturity": null,
+  "popularity": 7.85,
+  "synopsis": "Australian good girl Sandy and greaser Danny fell in love over the summer. But when they unexpectedly discover they're now in the same high school, will they be able to rekindle their romance despite their eccentric friends?",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/e/e2/Grease_ver2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 2000,
+  "title": "Lethal Weapon",
+  "year": 1987,
+  "genres": [
+   "Aventura",
+   "Ação",
+   "Comédia",
+   "Suspense",
+   "Crime"
+  ],
+  "duration": 110,
+  "maturity": null,
+  "popularity": 13.18,
+  "synopsis": "Veteran buttoned-down LAPD detective Roger Murtaugh is partnered with unhinged cop Martin Riggs, who -- distraught after his wife's death -- has a death wish and takes unnecessary risks with criminals at every turn. The odd couple embark on their first homicide investigation as partners, involving a young woman known to Murtaugh with ties to a drug and prostitution ring.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/d/d9/Lethal_weapon1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1079,
+  "title": "A Fish Called Wanda",
+  "year": 1988,
+  "genres": [
+   "Comédia",
+   "Crime"
+  ],
+  "duration": 108,
+  "maturity": null,
+  "popularity": 11.4,
+  "synopsis": "A diamond advocate is attempting to steal a collection of diamonds, yet troubles arise when he realizes that he is not the only one after the diamonds.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/9/9f/A_Fish_Called_Wanda_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1247,
+  "title": "The Graduate",
+  "year": 1967,
+  "genres": [
+   "Drama"
+  ],
+  "duration": 106,
+  "maturity": null,
+  "popularity": 12.06,
+  "synopsis": "A recent college graduate finds himself in a love triangle with an older woman and her daughter.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/8/8b/Graduateposter67.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 2291,
+  "title": "Edward Scissorhands",
+  "year": 1990,
+  "genres": [
+   "Fantasia",
+   "Drama",
+   "Romance"
+  ],
+  "duration": 105,
+  "maturity": null,
+  "popularity": 17.61,
+  "synopsis": "A small suburban town receives a visit from a castaway unfinished science experiment named Edward.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/3/3b/Edwardscissorhandsposter.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 3948,
+  "title": "Meet the Parents",
+  "year": 2000,
+  "genres": [
+   "Comédia",
+   "Romance"
+  ],
+  "duration": 108,
+  "maturity": null,
+  "popularity": 14.18,
+  "synopsis": "Greg Focker is ready to marry his girlfriend, Pam, but before he pops the question, he must win over her formidable father, humorless former CIA agent Jack Byrnes, at the wedding of Pam's sister. As Greg bends over backward to make a good impression, his visit to the Byrnes home turns into a hilarious series of disasters, and everything that can go wrong does, all under Jack's critical, hawklike gaze.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/0/05/Meet_the_parents_ver2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 16,
+  "title": "Casino",
+  "year": 1995,
+  "genres": [
+   "Drama",
+   "Crime"
+  ],
+  "duration": 178,
+  "maturity": null,
+  "popularity": 10.14,
+  "synopsis": "The life of the gambling paradise – Las Vegas – and its dark mafia underbelly.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/c/cb/Casino_%28Martins_Scorsese_film%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 3481,
+  "title": "High Fidelity",
+  "year": 2000,
+  "genres": [
+   "Comédia",
+   "Drama",
+   "Romance",
+   "Música"
+  ],
+  "duration": 113,
+  "maturity": null,
+  "popularity": 8.52,
+  "synopsis": "When record store owner Rob Gordon gets dumped by his girlfriend, Laura, because he hasn't changed since they met, he revisits his top five breakups of all time in an attempt to figure out what went wrong. As Rob seeks out his former lovers to find out why they left, he keeps up his efforts to win Laura back.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/8/8f/High_Fidelity_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 337,
+  "title": "What's Eating Gilbert Grape",
+  "year": 1993,
+  "genres": [
+   "Romance",
+   "Drama"
+  ],
+  "duration": 118,
+  "maturity": null,
+  "popularity": 10.39,
+  "synopsis": "Gilbert has to care for his brother Arnie and his obese mother, which gets in the way when love walks into his life.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/5/5c/What%27s_Eating_Gilbert_Grape_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 62,
+  "title": "Mr. Holland's Opus",
+  "year": 1995,
+  "genres": [
+   "Música",
+   "Drama",
+   "Família"
+  ],
+  "duration": 137,
+  "maturity": null,
+  "popularity": 7.14,
+  "synopsis": "In 1965, passionate musician Glenn Holland takes a day job as a high school music teacher, convinced it's just a small obstacle on the road to his true calling: writing a historic opus. As the decades roll by with the composition unwritten but generations of students inspired through his teaching, Holland must redefine his life's purpose.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/9/99/Mr_Hollands_Opus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1307,
+  "title": "When Harry Met Sally...",
+  "year": 1989,
+  "genres": [
+   "Comédia",
+   "Romance",
+   "Drama"
+  ],
+  "duration": 96,
+  "maturity": null,
+  "popularity": 8.34,
+  "synopsis": "During their travels from Chicago to New York, Harry and Sally Will debate whether or not sex ruins a perfect relationship between a man and a woman. Eleven years and later, they're still no closer to finding the answer.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/1/1c/WhenHarryMetSallyPoster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 908,
+  "title": "North by Northwest",
+  "year": 1959,
+  "genres": [
+   "Mistério",
+   "Suspense"
+  ],
+  "duration": 136,
+  "maturity": null,
+  "popularity": 12.41,
+  "synopsis": "Advertising man Roger Thornhill is mistaken for a spy, triggering a deadly cross-country chase.",
+  "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Northbynorthwest1.jpg/500px-Northbynorthwest1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": 17,
+  "title": "Sense and Sensibility",
+  "year": 1995,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "duration": 136,
+  "maturity": null,
+  "popularity": 10.67,
+  "synopsis": "Rich Mr. Dashwood dies, leaving his second wife and her daughters poor by the rules of inheritance. Two daughters are the titular opposites.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/6/69/Sense_and_sensibility.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 508,
+  "title": "Philadelphia",
+  "year": 1993,
+  "genres": [
+   "Drama"
+  ],
+  "duration": 125,
+  "maturity": null,
+  "popularity": 13.37,
+  "synopsis": "No one would take his case until one man was willing to take on the system. Two competing lawyers join forces to sue a prestigious law firm for AIDS discrimination. As their unlikely friendship develops their courage overcomes the prejudice and corruption of their powerful adversaries.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/0/00/Philadelphia_imp.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 2710,
+  "title": "The Blair Witch Project",
+  "year": 1999,
+  "genres": [
+   "Terror",
+   "Mistério"
+  ],
+  "duration": 81,
+  "maturity": null,
+  "popularity": 14.84,
+  "synopsis": "In October of 1994 three student filmmakers disappeared in the woods near Burkittsville, Maryland, while shooting a documentary. A year later their footage was found.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/2/26/Blair_Witch_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 3408,
+  "title": "Erin Brockovich",
+  "year": 2000,
+  "genres": [
+   "Drama"
+  ],
+  "duration": 131,
+  "maturity": null,
+  "popularity": 10.14,
+  "synopsis": "A twice-divorced mother of three who sees an injustice, takes on the bad guy and wins -- with a little help from her push-up bra. Erin goes to work for an attorney and comes across medical records describing illnesses clustered in one nearby town. She starts investigating and soon exposes a monumental cover-up.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/a/a9/Erin_Brockovich_%28film_poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 6711,
+  "title": "Lost in Translation",
+  "year": 2003,
+  "genres": [
+   "Drama"
+  ],
+  "duration": 102,
+  "maturity": null,
+  "popularity": 11.61,
+  "synopsis": "Two lost souls visiting Tokyo -- the young, neglected wife of a photographer and a washed-up movie star shooting a TV commercial -- find an odd solace and pensive freedom to be real in each other's company, away from their lives in America.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/4/4c/Lost_in_Translation_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 923,
+  "title": "Citizen Kane",
+  "year": 1941,
+  "genres": [
+   "Mistério",
+   "Drama"
+  ],
+  "duration": 119,
+  "maturity": null,
+  "popularity": 15.81,
+  "synopsis": "Newspaper magnate, Charles Foster Kane is taken from his mother as a boy and made the ward of a rich industrialist. As a result, every well-meaning, tyrannical or self-destructive move he makes for the rest of his life appears in some way to be a reaction to that deeply wounding event.",
+  "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Citizen_Kane_poster%2C_1941_%28Style_B%2C_unrestored%29.jpg/500px-Citizen_Kane_poster%2C_1941_%28Style_B%2C_unrestored%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": 8636,
+  "title": "Spider-Man 2",
+  "year": 2004,
+  "genres": [
+   "Ação",
+   "Aventura",
+   "Fantasia"
+  ],
+  "duration": 127,
+  "maturity": null,
+  "popularity": 10.83,
+  "synopsis": "Peter Parker is going through a major identity crisis. Burned out from being Spider-Man, he decides to shelve his superhero alter ego, which leaves the city suffering in the wake of carnage left by the evil Doc Ock. In the meantime, Parker still can't act on his feelings for Mary Jane Watson, a girl he's loved since childhood.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/4/4e/Spider-Man_2_USA_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 8368,
+  "title": "Harry Potter and the Prisoner of Azkaban",
+  "year": 2004,
+  "genres": [
+   "Aventura",
+   "Fantasia",
+   "Família"
+  ],
+  "duration": 141,
+  "maturity": null,
+  "popularity": 28.46,
+  "synopsis": "Harry, Ron and Hermione return to Hogwarts for another magic-filled year. Harry comes face to face with danger yet again, this time in the form of escaped convict, Sirius Black – and turns to sympathetic Professor Lupin for help.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/1/18/Harry_Potter_and_the_Prisoner_of_Azkaban_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 48516,
+  "title": "The Departed",
+  "year": 2006,
+  "genres": [
+   "Drama",
+   "Suspense",
+   "Crime"
+  ],
+  "duration": 151,
+  "maturity": null,
+  "popularity": 18.52,
+  "synopsis": "To take down South Boston's Irish Mafia, the police send in one of their own to infiltrate the underworld, not realizing the syndicate has done likewise. While an undercover cop curries favor with the mob kingpin, a career criminal rises through the police ranks. But both sides soon discover there's a mole among them.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/5/50/Departed234.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": 1653,
+  "title": "Gattaca",
+  "year": 1997,
+  "genres": [
+   "Suspense",
+   "Ficção Científica",
+   "Mistério",
+   "Romance"
+  ],
+  "duration": 106,
+  "maturity": null,
+  "popularity": 12.89,
+  "synopsis": "Science fiction drama about a future society in the era of indefinite eugenics where humans are set on a life course depending on their DNA. The young Vincent Freeman is born with a condition that would prevent him from space travel, yet he is determined to infiltrate the GATTACA space program.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/d/de/Gattaca_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ }
 ]

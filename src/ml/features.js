@@ -197,7 +197,8 @@ export function createTrainingData(ctx) {
         movieVector.dispose()
 
         inputs.push([...userProfile, ...movieProfile])
-        results.push(normalize(rating, 1, 5))
+        // notas da base do Kaggle vão de 0.5 a 5 (meias estrelas)
+        results.push(normalize(rating, 0.5, 5))
       })
     })
 

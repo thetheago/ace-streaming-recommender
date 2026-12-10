@@ -83,7 +83,7 @@ export function createCatalog({ store, onOpenMovie, onOpenLab }) {
         ${eyebrow}
         <h1 class="hero__title">${escapeHTML(movie.title)}</h1>
         <p class="hero__meta">
-          <span class="maturity maturity--${movie.maturity}">${movie.maturity}</span>
+          ${movie.maturity ? `<span class="maturity maturity--${movie.maturity}">${movie.maturity}</span>` : ''}
           <span>${movie.year}</span><span>${formatDuration(movie.duration)}</span>
           <span>${movie.genres.join(' · ')}</span>
         </p>

@@ -46,8 +46,13 @@ npm run api               # em outro terminal
 └───────────────────────────────────────────────┘
 ```
 
-- **Dados:** `data/movies.json` (42 filmes, 12 gêneros) e `data/users.json` (11 perfis
-  com gostos distintos + um perfil vazio para testar *cold start*).
+- **Dados:** `data/movies.json` (200 filmes, 17 gêneros) e `data/users.json` (301 perfis,
+  21 mil notas de 0.5 a 5 + um perfil vazio para testar *cold start*). Vêm de um recorte da
+  [The Movies Dataset](https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset)
+  (notas reais do MovieLens), gerado por `scripts/convert_kaggle.py`. Nomes e idades são
+  **fictícios** (a base não tem) e os pôsteres vêm da Wikipédia. Para regerar, baixe a base
+  em `data/kaggle/archive/` (ignorada pelo git) e rode `python3 scripts/convert_kaggle.py`.
+- A base pequena original (42 filmes, 11 perfis) está em `data/pequena/`.
 - O histórico que você altera na interface fica no `localStorage` (botão "Restaurar
   históricos originais" no Laboratório).
 - As capas são links para a Wikipédia (en), só para estudo local: os direitos são dos

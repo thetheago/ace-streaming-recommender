@@ -1,2 +1,5 @@
 node_modules/
 .env
+
+# base original do Kaggle (~900 MB e licença própria): fica só local
+data/kaggle/
