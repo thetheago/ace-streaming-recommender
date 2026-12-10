@@ -252,7 +252,11 @@ const handlers = {
           epoch: epoch + 1,
           epochs,
           loss: logs.loss,
-          accuracy: logs.acc ?? logs.accuracy,
+          valLoss: logs.val_loss,
+          // a métrica depende do compile: 'mae' (regressão) ou 'accuracy' (classificação)
+          metricName: logs.mae != null ? 'mae' : 'accuracy',
+          metric: logs.mae ?? logs.acc ?? logs.accuracy,
+          valMetric: logs.val_mae ?? logs.val_acc ?? logs.val_accuracy,
         })
       })
     } catch (err) {

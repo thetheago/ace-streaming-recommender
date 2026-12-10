@@ -3,7 +3,7 @@ import { escapeHTML, toast } from './helpers.js'
 
 // Laboratório: painel lateral para ver o "lado de dentro" do modelo.
 //  - checklist das etapas do ROTEIRO (validado automaticamente pelo worker)
-//  - treino com gráfico de loss/accuracy por época
+//  - treino com gráficos de loss e da métrica (mae ou accuracy) por época, treino × validação
 //  - inspetor de tensores (o vetor de um filme e do perfil atual)
 const STEP_NUMBER = { context: 1, movie: 2, user: 3, data: 4, model: 5, train: 6, predict: 7 }
 const STATUS_ICON = { ok: '✓', todo: '', error: '!', blocked: '·', pending: '…' }
@@ -21,12 +21,13 @@ export function createLab({ store, ml, onTrain }) {
     stats: $('#trainStats'),
     loss: $('#lossChart'),
     acc: $('#accChart'),
+    accCaption: $('#accCaption'),
     movieSelect: $('#inspectMovie'),
     movieVector: $('#movieVector'),
     userVector: $('#userVector'),
     userLabel: $('#userVectorLabel'),
   }
-  const run = { losses: [], accs: [], epochs: 0 }
+  const run = { losses: [], valLosses: [], accs: [], valAccs: [], metricName: null, epochs: 0 }
 
   // ---------- abrir / fechar ----------
   const setOpen = open => {
@@ -81,27 +82,42 @@ export function createLab({ store, ml, onTrain }) {
 
   ml.on('trainStart', ({ epochs, samples, params }) => {
     run.losses = []
+    run.valLosses = []
     run.accs = []
+    run.valAccs = []
+    run.metricName = null
     run.epochs = epochs
     els.stats.innerHTML = `${samples} exemplos · ${params.toLocaleString('pt-BR')} parâmetros · época 0/${epochs}`
     els.progress.style.setProperty('--p', 0)
     redrawCharts()
   })
 
-  ml.on('trainEpoch', ({ epoch, epochs, loss, accuracy }) => {
+  ml.on('trainEpoch', ({ epoch, epochs, loss, valLoss, metricName, metric, valMetric }) => {
     if (loss != null) run.losses.push(loss)
-    if (accuracy != null) run.accs.push(accuracy)
+    if (valLoss != null) run.valLosses.push(valLoss)
+    if (metric != null) run.accs.push(metric)
+    if (valMetric != null) run.valAccs.push(valMetric)
+    if (metricName !== run.metricName) {
+      run.metricName = metricName
+      els.accCaption.innerHTML = metricName === 'mae'
+        ? 'MAE <small>(erro médio do chute · menor = melhor)</small>'
+        : 'Accuracy <small>(0–100%)</small>'
+    }
+    const fmt = v => (metricName === 'mae' ? v.toFixed(3) : `${(v * 100).toFixed(1)}%`)
     els.progress.style.setProperty('--p', epoch / epochs)
     els.stats.innerHTML = `
       época <b>${epoch}/${epochs}</b> ·
       loss <b class="c-loss">${loss != null ? loss.toFixed(4) : '—'}</b>
-      ${accuracy != null ? `· accuracy <b class="c-acc">${(accuracy * 100).toFixed(1)}%</b>` : ''}`
+      ${valLoss != null ? `(val ${valLoss.toFixed(4)})` : ''}
+      ${metric != null ? `· ${metricName} <b class="c-acc">${fmt(metric)}</b>` : ''}
+      ${valMetric != null ? `(val ${fmt(valMetric)})` : ''}`
     redrawCharts()
   })
 
   function redrawCharts() {
-    drawLineChart(els.loss, run.losses, { color: '#ff7a90', totalPoints: run.epochs })
-    drawLineChart(els.acc, run.accs, { color: '#4fe3b0', min: 0, max: 1, totalPoints: run.epochs })
+    drawLineChart(els.loss, run.losses, { color: '#ff7a90', totalPoints: run.epochs, compare: run.valLosses })
+    const range = run.metricName === 'mae' ? { min: 0 } : { min: 0, max: 1 }
+    drawLineChart(els.acc, run.accs, { color: '#4fe3b0', ...range, totalPoints: run.epochs, compare: run.valAccs })
   }
 
   store.on('model:changed', status => {
