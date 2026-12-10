@@ -64,6 +64,33 @@ export function buildContext(movies, users) {
       })
   )
 
+  // Média de notas por FILME (viés do filme: amado × fraco). Mesmo padrão de
+  // soma + contagem por id da idade. Régua 0.5–5: a escala de notas do Kaggle.
+  // (A média do USUÁRIO é calculada no encodeUser, direto do histórico dele,
+  // porque o histórico pode mudar na interface depois do buildContext.)
+  // Limitação conhecida: as médias incluem a nota que depois vira gabarito (leakage
+  // pequeno: ~100 notas por filme, então uma nota pesa pouco).
+  const movieRatingSums = {}, movieRatingCounts = {}
+  let allRatingsSum = 0, allRatingsCount = 0
+
+  users.forEach(user => {
+      user.history.forEach(({ movieId, rating }) => {
+          movieRatingSums[movieId] = (movieRatingSums[movieId] || 0) + rating
+          movieRatingCounts[movieId] = (movieRatingCounts[movieId] || 0) + 1
+          allRatingsSum += rating
+          allRatingsCount++
+      })
+  })
+
+  // sem nenhuma nota (cold start / filme nunca avaliado): usa a média geral da plataforma
+  const averageRating = normalize(allRatingsSum / (allRatingsCount || 1), 0.5, 5)
+  const avgOrDefault = (sums, counts, id) =>
+      counts[id] ? normalize(sums[id] / counts[id], 0.5, 5) : averageRating
+
+  const averageRatingPerMovie = Object.fromEntries(
+      movies.map(movie => [movie.id, avgOrDefault(movieRatingSums, movieRatingCounts, movie.id)])
+  )
+
   const indexedMovies = Object.fromEntries(movies.map(movie => [movie.id, movie]))
 
   return {
@@ -82,8 +109,10 @@ export function buildContext(movies, users) {
     minUserAge,
     averageUserAge,
     averageAgePerMovie,
-    // age + duration + popularity + year + genres
-    dimensions: 1 + 1 + 1 + 1 + genres.length
+    averageRating,
+    averageRatingPerMovie,
+    // age + rating + duration + popularity + year + genres
+    dimensions: 1 + 1 + 1 + 1 + 1 + genres.length
   }
   
 }
@@ -104,12 +133,13 @@ export function encodeMovie(movie, ctx) {
   // return tf.concat1d([age, duration, popularity, year, genres]);
 
   const age = ctx.averageAgePerMovie[movie.id];
+  const rating = ctx.averageRatingPerMovie[movie.id] ?? ctx.averageRating; // o quanto o filme costuma receber
   const duration = normalize(movie.duration, ctx.minMovieDuration, ctx.maxMovieDuration);
   const popularity = normalize(movie.popularity, ctx.minPopularity, ctx.maxPopularity);
   const year = normalize(movie.year, ctx.minYear, ctx.maxYear);
   const genres = ctx.genres.map(genre => movie.genres.includes(genre) ? 1 : 0);
 
-  return tf.tensor1d([age, duration, popularity, year, ...genres]);
+  return tf.tensor1d([age, rating, duration, popularity, year, ...genres]);
 }
 
 // OPCIONAL: nomes das posições do vetor, na ordem em que você as montou (string[]).
@@ -126,14 +156,16 @@ export function encodeUser(user, ctx) {
   const age = normalize(user.age, ctx.minUserAge, ctx.maxUserAge);
 
   if (user.history.length === 0) {
-    // age + duration + popularity + year + genres
+    // age + rating + duration + popularity + year + genres
+    // sem histórico não há "jeito de dar nota": assume a média geral da plataforma
+    const rating     = ctx.averageRating;
 
     const duration   = normalize((ctx.maxMovieDuration + ctx.minMovieDuration) / 2, ctx.minMovieDuration, ctx.maxMovieDuration);
     const popularity = normalize((ctx.maxPopularity + ctx.minPopularity) / 2, ctx.minPopularity, ctx.maxPopularity);
     const year       = normalize((ctx.maxYear + ctx.minYear) / 2, ctx.minYear, ctx.maxYear);
     const genres     = ctx.genres.map(() => 0);
 
-    return tf.tensor1d([age, duration, popularity, year, ...genres]);
+    return tf.tensor1d([age, rating, duration, popularity, year, ...genres]);
   }
 
   // Média PONDERADA pela nota: cada filme conta proporcionalmente ao quanto o
@@ -148,7 +180,7 @@ export function encodeUser(user, ctx) {
 
   for (const { movieId, rating } of user.history) {
     const movieTensor = encodeMovie(ctx.indexedMovies[movieId], ctx)
-    const values = movieTensor.dataSync() // copia os 16 números do tensor para um array comum
+    const values = movieTensor.dataSync() // copia os números do tensor para um array comum
     movieTensor.dispose()                 // recebemos o tensor do encodeMovie, então somos nós que liberamos
 
     values.forEach((value, column) => {
@@ -164,6 +196,12 @@ export function encodeUser(user, ctx) {
   // f0 do filme é a idade do PÚBLICO; no usuário, trocamos pela idade DELE,
   // na mesma régua (min/max de usuários), para as posições significarem o mesmo.
   profile[0] = age
+
+  // f1 do filme é o quanto ele costuma RECEBER; no usuário, o quanto ele costuma DAR
+  // (viés do usuário: generoso × exigente). Mesma régua 0.5–5.
+  // Limitação conhecida: inclui a nota que vira gabarito (~70 notas por usuário, pesa pouco).
+  const userAverage = user.history.reduce((acc, h) => acc + h.rating, 0) / user.history.length
+  profile[1] = normalize(userAverage, 0.5, 5)
 
   // limitação conhecida: o perfil usa TODOS os filmes do histórico, inclusive o
   // que depois vira gabarito no treino (etapa 4). Versão "de livro": separar o histórico.
