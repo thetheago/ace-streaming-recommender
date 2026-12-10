@@ -12,7 +12,7 @@ import { todo } from './todo.js'
 // `epochs` é obrigatório porque o Laboratório o usa na barra de progresso.
 // O valor abaixo é só um marcador. Escolha o seu e adicione outros que precisar.
 export const TRAINING_CONFIG = {
-  epochs: 1,
+  epochs: 100,
 }
 
 // ETAPA 5
@@ -39,7 +39,15 @@ export function createModel(inputDim) {
 // Efeito: o modelo termina treinado (esta função é assíncrona).
 // Ao fim de cada época chame onEpochEnd(indiceDaEpoca, logs): é o que desenha os gráficos.
 export async function trainModel(model, data, onEpochEnd) {
-  todo('trainModel', 6)
+
+
+  return await model.fit(data.xs, data.ys, {
+        epochs: TRAINING_CONFIG.epochs,
+        batchSize: 32,
+        shuffle: true,
+        validationSplit: 0.2,
+        callbacks: { onEpochEnd }
+    })
 }
 
 // ETAPA 7
