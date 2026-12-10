@@ -6,6 +6,7 @@
 // Docs: https://js.tensorflow.org/api/latest/
 // =============================================================================
 
+import { encodeMovie, encodeUser } from './features.js';
 import { todo } from './todo.js'
 
 // Hiperparâmetros: valores que VOCÊ escolhe (a rede não os aprende).
@@ -22,7 +23,9 @@ export function createModel(inputDim) {
   
   const model = tf.sequential();
 
-  model.add(tf.layers.dense({ inputShape: [inputDim], units: 32, activation: 'relu' }));
+  model.add(tf.layers.dense({ inputShape: [inputDim], units: 128, activation: 'relu' }));
+  model.add(tf.layers.dense({ units: 64, activation: 'relu' }));
+  model.add(tf.layers.dense({ units: 32, activation: 'relu' }));
   model.add(tf.layers.dense({ units: 1, activation: 'sigmoid' }));
 
   model.compile({
@@ -43,7 +46,7 @@ export async function trainModel(model, data, onEpochEnd) {
 
   return await model.fit(data.xs, data.ys, {
         epochs: TRAINING_CONFIG.epochs,
-        batchSize: 32,
+        batchSize: 256,
         shuffle: true,
         validationSplit: 0.2,
         callbacks: { onEpochEnd }
@@ -55,5 +58,33 @@ export async function trainModel(model, data, onEpochEnd) {
 // Devolve: [{ movieId, score }], um item para CADA filme do catálogo.
 //   score é um número de 0 a 1. A ordem não importa (a interface ordena).
 export async function predictScores(model, ctx, user) {
-  todo('predictScores', 7)
+  if (!model) return;
+
+  const userVector = encodeUser(user, ctx)
+  const userArray  = userVector.dataSync()
+  userVector.dispose()
+
+  const inputs     = ctx.movies.map((movie) => {
+    const movieVector = encodeMovie(movie, ctx)
+    const result = [...userArray, ...movieVector.dataSync()];
+
+    movieVector.dispose();
+
+    return result;
+  })
+
+  const input = tf.tensor2d(inputs)
+  const predictVector = model.predict(input)
+  const predictions = predictVector.dataSync()
+  predictVector.dispose()
+  input.dispose()
+
+  const scores = ctx.movies.map((movie, index) => {
+    return {
+      movieId: movie.id,
+      score: predictions[index]
+    }
+  })
+
+  return scores
 }

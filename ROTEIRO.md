@@ -228,9 +228,13 @@ do treino, a rede recebe uma língua que não aprendeu.
 
 **Perguntas**
 - O que a rede espera receber? Que forma isso tem para 42 filmes de uma vez?
+R: A rede espera receber xs e ys que sao vetores casados de filme e usuario e um vetor e rating para tentar prever
 - Por que dar uma nova nota a um filme muda as recomendações **sem** treinar de novo?
+R : Boa pergunta, eu nao tinha parado pra pensar nisso, faz sentido por que o modelo ja esta treinado/compilado, entao dando um input diferente ele vai tentar prever com base nesse novo input
 - O contador de tensores cresce a cada recomendação? O que isso indica?
+R: Sim, se a um novo filme teria um novo par filme + usuario para cada usuario, isso indica que o modelo deve ser treinado novamente
 - Com 10 milhões de filmes, o que ficaria lento aqui? (essa é a porta para a Parte 2)
+R: O treinamento
 
 **Estude:** inferência, predição em lote.
 
