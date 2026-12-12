@@ -9,14 +9,16 @@
     "api": "node --env-file=.env --watch server/index.js",
     "db:up": "docker compose up -d --wait",
     "db:down": "docker compose down",
-    "db:psql": "docker compose exec db psql -U ace"
+    "db:psql": "docker compose exec db psql -U ace",
+    "db:seed": "node --env-file=.env scripts/seed.mjs",
+    "train": "node --env-file=.env scripts/train.mjs"
   },
   "devDependencies": {
-    "@tensorflow/tfjs": "^4.22.0",
     "browser-sync": "^3.0.4"
   },
   "dependencies": {
     "fastify": "^5.12.8",
-    "pg": "^8.23.1"
+    "pg": "^8.23.1",
+    "@tensorflow/tfjs": "^4.22.0"
   }
 }

@@ -1,6 +1,7 @@
 // Estado da aplicação + um emissor de eventos simples.
-// O histórico dos usuários fica salvo no localStorage do navegador para você
-// poder "assistir" filmes, recarregar a página e continuar de onde parou.
+// Com a API no ar, o histórico vem do banco e cada nota é gravada lá (persist: false).
+// Sem a API (modo estudo, só os JSON), ele fica no localStorage do navegador para
+// você poder "assistir" filmes, recarregar a página e continuar de onde parou.
 
 const STORAGE_KEY = 'ace:users:v1'
 
@@ -21,14 +22,14 @@ function saveUsers(users) {
   }
 }
 
-export function createStore({ movies, users }) {
+export function createStore({ movies, users, persist = true }) {
   const listeners = new Map()
   const emit = (event, payload) => listeners.get(event)?.forEach(fn => fn(payload))
 
   const state = {
     movies,
     moviesById: new Map(movies.map(m => [m.id, m])),
-    users: loadUsers() ?? structuredClone(users),
+    users: (persist && loadUsers()) || structuredClone(users),
     currentUserId: null,
     recommendations: [], // [{ movieId, score }] ordenado por score
     modelStatus: 'untrained', // 'untrained' | 'training' | 'trained'
@@ -40,7 +41,7 @@ export function createStore({ movies, users }) {
     const user = currentUser()
     if (!user) return
     mutator(user)
-    saveUsers(state.users)
+    if (persist) saveUsers(state.users)
     emit('history:changed', user)
   }
 
@@ -68,15 +69,17 @@ export function createStore({ movies, users }) {
         if (entry) entry.rating = rating
         else user.history.push({ movieId, rating })
       })
+      emit('rating:saved', { userId: state.currentUserId, movieId, rating })
     },
     unwatch(movieId) {
       updateHistory(user => {
         user.history = user.history.filter(h => h.movieId !== movieId)
       })
+      emit('rating:removed', { userId: state.currentUserId, movieId })
     },
     resetUsers(defaultUsers) {
       state.users = structuredClone(defaultUsers)
-      saveUsers(state.users)
+      if (persist) saveUsers(state.users)
       emit('history:changed', currentUser())
     },
     setRecommendations(list) {

@@ -1,4 +1,5 @@
 // Ponto de entrada: carrega os dados, liga a UI ao worker de ML.
+import { catalogApi } from './catalog-api.js'
 import { RecommenderClient } from './ml/client.js'
 import { createStore } from './state.js'
 import { createCatalog } from './ui/catalog.js'
@@ -8,13 +9,24 @@ import { createModal } from './ui/modal.js'
 import { createProfiles } from './ui/profiles.js'
 import { createVectorLab } from './ui/vector-lab.js'
 
-const [movies, defaultUsers] = await Promise.all([
-  fetch('data/movies.json').then(r => r.json()),
-  fetch('data/users.json').then(r => r.json()),
-])
+// Com a API no ar (npm run api), o catálogo e as notas vêm do Postgres e as
+// recomendações saem do modelo treinado no servidor (npm run train).
+// Sem a API, cai no modo estudo: lê os JSON e treina no navegador (Laboratório).
+let server = null // { model } quando a API respondeu
+let movies, defaultUsers
+try {
+  ;[movies, defaultUsers] = await Promise.all([catalogApi.movies(), catalogApi.users()])
+  server = { model: await catalogApi.model() }
+} catch {
+  ;[movies, defaultUsers] = await Promise.all([
+    fetch('data/movies.json').then(r => r.json()),
+    fetch('data/users.json').then(r => r.json()),
+  ])
+}
 window.__defaultUsers = defaultUsers
 
-const store = createStore({ movies, users: defaultUsers })
+const store = createStore({ movies, users: defaultUsers, persist: !server })
+if (server?.model) store.setModelStatus('trained')
 const ml = new RecommenderClient()
 
 const modal = createModal({ store })
@@ -58,6 +70,12 @@ async function recommend() {
   const user = store.currentUser()
   if (!user || store.state.modelStatus !== 'trained') return
   try {
+    if (server?.model) {
+      // o servidor já lê o histórico do banco: a nota que acabou de ser gravada conta
+      const { items } = await catalogApi.recommendations(user.id)
+      store.setRecommendations(items)
+      return
+    }
     store.setRecommendations(await ml.call('recommend', { user }))
   } catch (err) {
     toast(err.message, err.name === 'TodoError' ? 'info' : 'error')
@@ -77,13 +95,29 @@ store.on('user:changed', user => {
 store.on('history:changed', () => {
   catalog.render()
   lab.refreshVectors()
-  if (store.state.modelStatus === 'trained') {
+  // com a API, quem recomenda é o sync(), DEPOIS que a nota chegou no banco
+  if (store.state.modelStatus === 'trained' && !server?.model) {
     recommend()
     toast('Histórico atualizado — recomendações recalculadas com o mesmo modelo (sem re-treinar)')
   }
 })
 
 store.on('recs:changed', () => catalog.render())
+
+// com a API no ar, cada nota vai para o banco (é de lá que o treino lê)
+async function sync(request) {
+  try {
+    await request()
+    if (server.model) {
+      await recommend()
+      toast('Nota salva no banco: recomendações recalculadas com o mesmo modelo (sem re-treinar)')
+    }
+  } catch (err) {
+    toast(`Não salvou no banco: ${err.message}`, 'error')
+  }
+}
+store.on('rating:saved', ({ userId, movieId, rating }) => server && sync(() => catalogApi.rate(userId, movieId, rating)))
+store.on('rating:removed', ({ userId, movieId }) => server && sync(() => catalogApi.unrate(userId, movieId)))
 
 document.getElementById('labToggle').addEventListener('click', () => lab.toggle())
 document.getElementById('currentProfile').addEventListener('click', () => {

@@ -1,8 +1,11 @@
 // API local entre o navegador e o Postgres. (Infraestrutura: não precisa mexer.)
+// Catálogo, notas e recomendações com o modelo treinado pelo job (npm run train).
 // O navegador não fala com o Postgres direto: o protocolo é outro e a senha ficaria exposta.
 import Fastify from 'fastify'
 import pg from 'pg'
 import * as store from './vector-store.js'
+import * as catalog from './catalog-store.js'
+import * as recommender from './recommender.js'
 
 const { DATABASE_URL, API_PORT = '3101', WEB_ORIGIN = 'http://localhost:3100' } = process.env
 const pool = new pg.Pool({ connectionString: DATABASE_URL, max: 4, connectionTimeoutMillis: 3000 })
@@ -13,12 +16,13 @@ app.addHook('onRequest', async (req, reply) => {
   const { origin } = req.headers
   if (origin && origin !== WEB_ORIGIN) return reply.code(403).send({ message: 'origem não permitida' })
   reply.header('Access-Control-Allow-Origin', WEB_ORIGIN).header('Access-Control-Allow-Headers', 'content-type')
+    .header('Access-Control-Allow-Methods', 'GET, POST, DELETE, OPTIONS')
 })
 app.options('/*', async (_req, reply) => reply.code(204).send())
 
 app.setErrorHandler((err, _req, reply) => {
   const offline = ['ECONNREFUSED', 'ENOTFOUND'].includes(err.code) || /timeout/i.test(err.message)
-  const code = err.validation ? 400 : err.name === 'TodoError' ? 501 : offline ? 503 : 500
+  const code = err.validation ? 400 : err.statusCode ?? (err.name === 'TodoError' ? 501 : offline ? 503 : 500)
   if (code === 500) console.error(err)
   reply.code(code).send({
     name: err.name,
@@ -152,6 +156,36 @@ app.post('/search', {
     return rows
   })
 })
+
+// ---------- catálogo, notas e recomendações (arquitetura em docs/arquitetura.png) ----------
+
+app.get('/movies', async () => catalog.getMovies(pool))
+app.get('/users', async () => catalog.getUsers(pool))
+
+const ids = { type: 'object', required: ['userId', 'movieId'], properties: { userId: { type: 'integer' }, movieId: { type: 'integer' } } }
+
+app.post('/ratings', {
+  schema: { body: { ...ids, required: [...ids.required, 'rating'], properties: { ...ids.properties, rating: { type: 'number', minimum: 0.5, maximum: 5 } } } },
+}, async req => {
+  const { userId, movieId, rating } = req.body
+  await catalog.upsertRating(pool, userId, movieId, rating)
+  return { ok: true }
+})
+
+app.delete('/ratings/:userId/:movieId', { schema: { params: ids } }, async req => {
+  await catalog.deleteRating(pool, req.params.userId, req.params.movieId)
+  return { ok: true }
+})
+
+// versão ativa do modelo e as métricas do treino (null se nunca treinou)
+app.get('/model', async () => recommender.modelInfo(pool))
+
+app.get('/recommendations/:userId', {
+  schema: {
+    params: { type: 'object', properties: { userId: { type: 'integer' } } },
+    querystring: { type: 'object', properties: { limit: { type: 'integer', minimum: 1, maximum: 50, default: 10 } } },
+  },
+}, async req => transaction(db => recommender.recommend(db, req.params.userId, req.query.limit)))
 
 await app.listen({ port: Number(API_PORT), host: '127.0.0.1' })
 console.log(`API do Ace+ em http://localhost:${API_PORT}`)
