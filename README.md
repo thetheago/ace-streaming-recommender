@@ -9,15 +9,27 @@ Uma plataforma de streaming de estudo, com recomendações de filmes geradas por
 
 ## Como rodar
 
+**Modo estudo** (só o navegador: lê os JSON e treina no Laboratório):
+
 ```bash
 npm install
 npm start   # http://localhost:3100
-
-# só para a parte 2 (banco de vetores)
-cp -n .env.example .env   # e troque a senha nos dois lugares
-npm run db:up
-npm run api               # em outro terminal
 ```
+
+**Modo servidor** (catálogo e notas no Postgres, modelo treinado offline):
+
+```bash
+cp -n .env.example .env   # e troque a senha nos dois lugares
+npm run db:up             # Postgres + pgvector no Docker
+npm run db:seed           # data/*.json → tabelas (pode repetir)
+npm run train             # treina com as notas do banco e ativa uma versão nova (~3 min)
+npm run api               # em outro terminal: http://localhost:3101
+npm start                 # o front detecta a API e passa a usá-la
+```
+
+Com a API no ar, cada nota vai para o banco e as recomendações saem do modelo ativo, na
+hora, sem re-treinar. Para o modelo aprender com as notas novas, rode `npm run train` de
+novo: a API carrega a versão nova sozinha.
 
 ## Divisão do trabalho
 
@@ -28,12 +40,23 @@ npm run api               # em outro terminal
 | **Features e tensores** | **Thiago** | `src/ml/features.js` |
 | **Rede neural, treino e inferência** | **Thiago** | `src/ml/model.js` |
 | API local, container do Postgres e validações | Claude | `server/index.js`, `docker-compose.yml` |
+| Catálogo no banco, versões do modelo, job de treino, rotas de recomendação | Claude | `server/catalog-store.js`, `server/model-io.js`, `server/recommender.js`, `scripts/` |
 | **Banco de vetores e ranking em dois estágios** | **Thiago** | `server/vector-store.js`, `src/ml/vectors.js` |
 
 👉 Comece pelo **[ROTEIRO.md](./ROTEIRO.md)** (etapas 1 a 7) e siga para o
 **[ROTEIRO-PARTE-2.md](./ROTEIRO-PARTE-2.md)** (banco de vetores, etapas 8 a 12).
 
 ## Arquitetura
+
+![Arquitetura do Ace+](docs/arquitetura.png)
+
+Treino **offline** (`npm run train`): lê as notas do Postgres, roda o código de `src/ml/` no
+Node e grava uma **versão** em `model_versions` (pesos + a normalização do `buildContext`,
+que precisam andar juntos). Recomendação **online** (`GET /recommendations/:id`): enquanto a
+Parte 2 é TODO, a rede avalia o catálogo inteiro; com ela pronta, o pgvector escolhe ~50
+candidatos e a rede ranqueia só esses. O diagrama é gerado por `docs/build_arquitetura.py`.
+
+Dentro do navegador (modo estudo):
 
 ```
 ┌──────────── thread principal (UI) ────────────┐        ┌─────── Web Worker ───────┐
@@ -53,8 +76,8 @@ npm run api               # em outro terminal
   **fictícios** (a base não tem) e os pôsteres vêm da Wikipédia. Para regerar, baixe a base
   em `data/kaggle/archive/` (ignorada pelo git) e rode `python3 scripts/convert_kaggle.py`.
 - A base pequena original (42 filmes, 11 perfis) está em `data/pequena/`.
-- O histórico que você altera na interface fica no `localStorage` (botão "Restaurar
-  históricos originais" no Laboratório).
+- No modo estudo, o histórico que você altera na interface fica no `localStorage` (botão
+  "Restaurar históricos originais" no Laboratório). No modo servidor, fica na tabela `ratings`.
 - As capas são links para a Wikipédia (en), só para estudo local: os direitos são dos
   estúdios. Antes de publicar, troque pela API do TMDB (com a atribuição exigida). Sem
   internet, aparece um pôster gerado por CSS.
